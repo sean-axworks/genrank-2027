@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { plan, cost, range, rangeText, clockText, dayText, notice, calendar } from '../web/calc.js';
+import { plan, cost, range, rangeText, clockText, dayText, notice, calendar, overDay, after, strips } from '../web/calc.js';
 
 const d = (s) => new Date(s);
 
@@ -55,4 +55,28 @@ test('부고와 달력', () => {
   assert.match(text, /홍길동님께서/);
   assert.match(text, /발인: 12월 29일 화요일 아침 7시/);
   assert.match(calendar([{ start: d('2026-12-29T07:00'), title: '발인' }]), /SUMMARY:발인/);
+});
+
+test('24시간을 조금 넘긴 시간', () => {
+  assert.equal(overDay(28), 4);
+  assert.equal(overDay(24), 0);
+  assert.equal(overDay(20), 0);
+  assert.equal(overDay(40), 0);
+});
+test('발인 뒤 날짜', () => {
+  const a = after(d('2026-12-27T23:40'), d('2026-12-29T07:00'));
+  assert.equal(dayText(a.samu), '12월 31일 목요일');
+  assert.equal(dayText(a.report), '1월 27일 수요일');
+  assert.equal(dayText(a.forty), '2월 13일 토요일');
+  assert.equal(dayText(a.waive), '3월 27일 토요일');
+  assert.equal(dayText(a.tax), '6월 30일 수요일');
+  assert.equal(dayText(after(d('2027-01-31T10:00'), d('2027-02-02T07:00')).report), '2월 28일 일요일');
+});
+test('시간띠를 더하면 빈소를 쓰는 시간과 같다', () => {
+  const p = plan(d('2026-12-27T23:40'));
+  const rows = strips(p);
+  assert.equal(rows.length, 3);
+  const sum = rows.reduce((t, r) => t + (r.room ? r.room[1] - r.room[0] : 0), 0);
+  assert.ok(Math.abs(sum * 0.24 - p.hours) < 1e-9);
+  assert.equal(rows.filter((r) => r.legal !== null).length, 1);
 });

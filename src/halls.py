@@ -9,7 +9,7 @@ import collections, csv, json, pathlib, re, sys
 
 OUT = pathlib.Path(__file__).parent.parent / "data" / "halls.json"
 SKIP = re.compile(
-    r"감면|할증|추가|초과|폐기물|관리비|청소|수거|반일|관외|타\s*시도|(?<!\d)(?:6|12|36|48|60|72)\s*시간(?!\s*이상)"
+    r"감면|할증|추가|초과|폐기물|관\s*리\s*비|게스트룸|객실사용|(?<!접)객실\(|청소|수거|반일|관외|타\s*시도|(?<!\d)(?:6|12|36|48|60|72)\s*시간(?!\s*이상)"
     r"|[2-5]\s*일\s*(?:장|기준|사용|\()(?!\s*례)|2박|3박|^20$"
 )
 ROOM = re.compile(r"빈소|분향|특실|일반실|VIP|\d\s*호|호실|실\s*\(", re.I)
@@ -24,7 +24,10 @@ def unit_of(text, won):
     stated = [int(n.replace(",", "").replace(".", "")) for n in re.findall(r"\d[\d,.]{3,}", text)]
     if any(abs(n * 24 - won) <= won * 0.03 for n in stated):
         return "d"
-    if hourly and won < 150_000:
+    # "특실 임대료 1일(1,200,000원)"에 50,000이 적혀 있으면 한 시간 값이다.
+    if won < 150_000 and any(abs(won * 24 - n) <= n * 0.03 for n in stated):
+        return "h"
+    if hourly and won < 150_000 or re.search(r"시간\s*기준", text) and won < 150_000:
         return "h"
     if daily or hourly:
         return "d"
@@ -70,6 +73,9 @@ def convert(halls, prices):
             rooms[key(name)].append(row)
         elif item == "안치실이용료" and {"h": 1_000, "d": 10_000, "n": 10_000}[unit] <= won <= {"h": 20_000, "d": 500_000, "n": 500_000}[unit]:
             morgue[key(name)].append(row)
+    for rows in rooms.values():  # 하루 값이 같은 곳 다른 방의 1/5도 안 되면 방 전체의 값으로 보기 어렵다
+        top = max((r[1] * (24 if r[0] == "h" else 1) for r in rows))
+        rows[:] = [r for r in rows if r[0] == "h" or r[1] * 5 >= top or r[1] >= 200_000]
     same = collections.Counter(key(h[2]) for h in halls)
     used, out = set(), []
     for sido, gu, name, address, phone, parking, owner, count, _, _, access, kind in halls:

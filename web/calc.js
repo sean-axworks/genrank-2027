@@ -82,3 +82,43 @@ export function calendar(events) {
       ...(place ? [`LOCATION:${safe(place)}`] : []), 'END:VEVENT']),
     'END:VCALENDAR'].join('\r\n');
 }
+
+// 하루 단위로 받는 곳은 24시간을 조금만 넘겨도 하루치가 더 붙는다. 넘긴 시간이 적으면 알려 준다.
+export function overDay(hours, limit = 8) {
+  const over = hours % 24;
+  return hours > 24 && over > 0 && over <= limit ? Math.ceil(over) : 0;
+}
+
+const monthsLater = (d, n) => {
+  const last = new Date(d.getFullYear(), d.getMonth() + n + 1, 0).getDate();
+  return new Date(d.getFullYear(), d.getMonth() + n, Math.min(d.getDate(), last));
+};
+
+// 발인 뒤에 돌아오는 날. 사망신고와 상속 기한은 돌아가신 날 바로 안 것으로 센다.
+export function after(death, leave) {
+  return {
+    samu: at(leave, 2, 0),
+    report: monthsLater(death, 1),
+    forty: at(death, 48, 0),
+    waive: monthsLater(death, 3),
+    tax: new Date(death.getFullYear(), death.getMonth() + 7, 0),
+  };
+}
+
+// 시간띠: 하루를 한 줄로, 돌아가신 뒤부터 빈소까지와 빈소를 쓰는 시간을 하루 안의 비율(0~100)로 나눈다.
+export function strips(p) {
+  const rows = [];
+  for (let n = 0; n < 8; n += 1) {
+    const from = at(p.death, n, 0);
+    const to = at(p.death, n + 1, 0);
+    if (from >= p.leave) break;
+    const cut = (a, b) => {
+      const x = Math.max(a, from);
+      const y = Math.min(b, to);
+      return y > x ? [((x - from) / (to - from)) * 100, ((y - from) / (to - from)) * 100] : null;
+    };
+    const legal = p.legal >= from && p.legal < to ? ((p.legal - from) / (to - from)) * 100 : null;
+    rows.push({ day: from, wait: cut(p.death, p.enter), room: cut(p.enter, p.leave), legal });
+  }
+  return rows;
+}

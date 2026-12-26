@@ -7,6 +7,43 @@ AREA = {
     "gg-ilsan": ("경기", "고양시"), "incheon-bupyeong": ("인천", "부평구"),
     "seoul-gwangjin": ("서울", "광진구"), "seoul-seodaemun": ("서울", "서대문구"),
 }
+# 규칙으로는 못 잇지만 명부의 주소를 보고 같은 곳임을 확인한 이름: (지역, AI가 말한 이름) -> 명부 이름
+SAME = {
+    ("busan", "고신대 복음병원 장례식장"): "고신대병원 장례식장",
+    ("busan", "부산아시아드장례식장"): "(주)장례식장아시아드",
+    ("busan", "쉴낙원 빌리브세웅병원장례식장"): "빌리브 세웅병원 쉴낙원 장례식장",
+    ("busan", "좋은리버뷰요양병원 장례식장"): "(주)비이케이더블유 좋은장례식장",
+    ("daegu", "대구가톨릭대학교병원 장례식장"): "대구가톨릭대학교의료원 장례식장",
+    ("daegu", "백합원"): "계명대학교동산병원백합원",
+    ("daegu", "영남대학교병원"): "영남대학교의료원 장례식장",
+    ("gwangju", "천지장례문화원 (광주 서구 매월동)"): "(주)천지문화원 (천지장례식장)",
+    ("incheon", "연수장례식장"): "더연수장례식장",
+    ("incheon", "인천세종병원 장례식장"): "(주)세종병원장례식장",
+    ("incheon", "청기와장례식장 송림점"): "청기와장례식장(송림점)",
+    ("incheon", "인천시민장례식장"): "학교법인영산학원시민장례식장",
+    ("jeju", "부민장례식장"): "그랜드부민장례식장",
+    ("ulsan", "동강병원 장례식장"): "소다미(주)동강병원장례식장",
+    ("busan-haeundae", "해운대성심요양병원 장례식장"): "성심장례식장",
+    ("cheonan", "순천향대 천안병원 장례식장"): "순천향천안장례식장",
+    ("cheongju", "청주참사랑장례식장"): "참사랑병원장례식장",
+    ("chuncheon", "춘천호반장례식장"): "호반병원장례식장",
+    ("gangneung", "우란장례식장"): "더원실업 우란장례식장",
+    ("gg-bucheon", "부천세종병원 장례식장"): "세종병원장례식장",
+    ("gg-gunpo", "원광대산본병원장례식장"): "학교법인영산학원 산본장례식장",
+    ("gg-gunpo", "산본장례식장"): "학교법인영산학원 산본장례식장",
+    ("gg-gwangmyeong", "예지원병원 장례식장"): "예지원장례식장",
+    ("gg-ilsan", "원당장례식장"): "원당장례식장(주)고양베스트",
+    ("gg-ilsan", "일산동국대병원"): "동국대학교일산장례식장",
+    ("gimhae", "누가병원장례식장"): "장유누가병원 장례식장",
+    ("gumi", "순천향대학교 부속 구미병원 장례식장"): "순천향장례식장",
+    ("incheon-bupyeong", "가톨릭대 인천성모병원 장례식장"): "인천성모장례식장",
+    ("incheon-bupyeong", "부평세림병원 장례식장"): "에스엘 부평지점 세림병원 장례식장",
+    ("jinju", "진주시민장례식장"): "진주시민장례식장 (주)휴드림",
+    ("jinju", "엠마우스요양병원 장례식장"): "엠마우스병원 장례식장",
+    ("seoul-yeongdeungpo", "신화요양병원 장례식장"): "신화장례식장",
+    ("seoul-yeongdeungpo", "성애병원장례식장"): "성애장례식장",
+    ("wonju", "원주 바른장례식장"): "(주)서원 바른장례식장",
+}
 TAIL = re.compile(r"(전문)?(장례식장|장례문화원|장례문화센터|장례문화타운|장례예식장|장례원|장례타운|국화원)$")
 HEAD = re.compile(r"^(서울특별시|인천광역시|부산광역시|대구광역시|경기도|강원도|강원특별자치도|경상북도|경상남도|충청북도|충청남도|전라남도|전북특별자치도)(?=.{3})")
 
@@ -61,13 +98,18 @@ def link(week, halls):
         pool = [h for h in halls if inside(h, where)]
         city = re.sub(r"(특별시|광역시|특별자치시|특별자치도|시|군|구)$", "", (where[1] or where[0]).split()[0])
         for e in q["named"]:
-            hall = best(e["name"], pool, city)
+            sure = SAME.get((q["region"], e["name"]))
+            hall = next((h for h in pool if h["name"] == sure), None) or best(e["name"], pool, city)
             if not hall:  # 옆 도시의 시설은 이름이 똑같고 전국에 하나뿐일 때만 잇는다.
                 same = [h for h in halls if core(h["name"]) == core(e["name"]) and len(core(e["name"])) >= 5]
                 hall = same[0] if len(same) == 1 else None
             row = {"question": q["slug"], "region": q["region"], "by": e["by"], "of": q["answers"], "called": e["name"], "slug": e["slug"], "week": q["week"]}
             if hall:
-                mentions[hall["slug"]].append(row)
+                twice = next((m for m in mentions[hall["slug"]] if m["question"] == q["slug"]), None)
+                if twice:  # 한 곳을 두 이름으로 부른 답은 합쳐 센다
+                    twice["by"] = sorted({*twice["by"], *e["by"]})
+                else:
+                    mentions[hall["slug"]].append(row)
             else:
                 unknown.append({**row, "name": e["name"], "region_name": q["region_name"]})
     return mentions, unknown
