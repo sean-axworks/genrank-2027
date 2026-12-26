@@ -1,0 +1,47 @@
+name: 새 측정 확인과 배포
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 21 * * 0-3" # 월~목 아침 6시 17분(한국). 일요일은 API 한도가 작아 쉰다
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow==12.0.0
+      - name: 새 주가 끝났으면 GenRank 답 읽기
+        if: github.event_name != 'push'
+        continue-on-error: true # 못 읽으면 지난주 자료로 그대로 배포한다
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+        run: python src/week.py
+      - name: 계산 검사
+        run: node --test tests/calc.test.mjs
+      - run: python src/build.py --og
+        env:
+          BASE: /genrank-2027/
+      - name: 새 주 자료 저장
+        if: github.event_name != 'push'
+        run: |
+          git diff --quiet data/week.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "새 주 측정 반영" data/week.json
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - id: deploy
+        uses: actions/deploy-pages@v4
