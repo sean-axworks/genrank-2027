@@ -121,11 +121,11 @@ let areaSource = '';
 const ends = (rows) => (rows.length > 6 ? [...rows.slice(0, 3), ...rows.slice(-3)] : rows);
 function showMoney() {
   const box = $('money');
-  if (!box) return;
+  if (!box || !areaHalls.length) return; // 아직 못 읽었으면 처음 그림을 그대로 둔다
   box.replaceChildren();
   const priced = areaHalls.filter((li) => least(li) < Infinity).sort((a, b) => least(a) - least(b));
   if (!priced.length) {
-    if (areaHalls.length) box.append(el('p', say.noPrice(areaLabel)));
+    box.append(el('p', say.noPrice(areaLabel)));
     return;
   }
   const told = priced.filter((li) => li.dataset.told === '1');

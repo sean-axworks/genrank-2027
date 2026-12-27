@@ -1,5 +1,5 @@
 """data/의 자료로 site/를 만든다. 쓰는 법: BASE=/genrank-2027/ python src/build.py [--og]"""
-import collections, datetime, html, json, os, pathlib, re, shutil, statistics, sys, urllib.parse
+import collections, datetime, hashlib, html, json, os, pathlib, re, shutil, statistics, sys, urllib.parse
 
 import match
 from week import FACTS
@@ -18,6 +18,11 @@ halls = json.loads((ROOT / "data/halls.json").read_text(encoding="utf-8"))
 week = json.loads((ROOT / "data/week.json").read_text(encoding="utf-8"))
 mentions, unknown = match.link(week, halls)
 esc = html.escape
+
+
+# 고칠 때마다 주소가 달라져, 예전 스크립트와 새 화면이 섞이지 않는다.
+ASSETS = ("app.js", "calc.js", "states.js", "style.css")
+VERSION = hashlib.sha256(b"".join((ROOT / "web" / name).read_bytes() for name in ASSETS)).hexdigest()[:8]
 
 
 def short(sido):
@@ -187,7 +192,7 @@ def page(path, title, description, body, home=False):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:image" content="{og}">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#17181a">
 <link rel="manifest" href="{BASE}app.webmanifest"><link rel="icon" href="{BASE}icon.svg"><link rel="preload" href="{BASE}title.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{BASE}style.css"><script type="module" src="{BASE}app.js"></script></head>
+<link rel="stylesheet" href="{BASE}style.css?v={VERSION}"><script type="module" src="{BASE}app.js?v={VERSION}"></script></head>
 <body data-base="{BASE}" data-week="{week['week']}"{' data-home' * home}>
 <header class="top"><a href="{BASE}">{band(3)}<b>사흘</b></a><nav><a href="{url('ai')}">AI가 빼놓은 값</a></nav></header>
 <main>{body}</main>
@@ -369,8 +374,10 @@ def ai_page():
 def main():
     shutil.rmtree(SITE, ignore_errors=True)
     SITE.mkdir()
-    for name in ("app.js", "calc.js", "states.js", "style.css", "icon.svg", "sw.js"):
+    for name in (*ASSETS, "icon.svg", "sw.js"):
         shutil.copy(ROOT / "web" / name, SITE / name)
+    script = (SITE / "app.js").read_text(encoding="utf-8")
+    (SITE / "app.js").write_text(re.sub(r"(from '\./\w+\.js)'", rf"\1?v={VERSION}'", script), encoding="utf-8")
     shutil.copy(ROOT / "web/fonts/title.woff2", SITE / "title.woff2")
     (SITE / "app.webmanifest").write_text(json.dumps({
         "name": "사흘", "short_name": "사흘", "start_url": BASE, "display": "standalone", "background_color": "#dfe0dc", "theme_color": "#17181a",
@@ -385,7 +392,7 @@ def main():
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(
         f"<url><loc>{ORIGIN}{url(*p)}</loc></url>" for p in paths) + "</urlset>", encoding="utf-8")
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {ORIGIN}{BASE}sitemap.xml\n", encoding="utf-8")
-    (SITE / "404.html").write_text(f'<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>없는 주소 | 사흘</title><link rel="stylesheet" href="{BASE}style.css"><main><section class="ask"><h1>없는 주소입니다</h1><p>장례식장 이름이 바뀌었을 수 있습니다. <a href="{BASE}">처음으로 가서 지역을 고르세요.</a></p></section></main></html>', encoding="utf-8")
+    (SITE / "404.html").write_text(f'<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>없는 주소 | 사흘</title><link rel="stylesheet" href="{BASE}style.css?v={VERSION}"><main><section class="ask"><h1>없는 주소입니다</h1><p>장례식장 이름이 바뀌었을 수 있습니다. <a href="{BASE}">처음으로 가서 지역을 고르세요.</a></p></section></main></html>', encoding="utf-8")
     print(len(paths), "쪽")
     if "--og" in sys.argv:
         import og
