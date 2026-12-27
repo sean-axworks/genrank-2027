@@ -1,4 +1,5 @@
-import { plan, range, rangeText, cost, dayText, clockText, inputValue, notice, calendar, overDay, after, strips, addHours } from './calc.js';
+import { plan, range, rangeText, man, cost, dayText, clockText, inputValue, notice, calendar, overDay, after, strips, addHours } from './calc.js';
+import * as say from './states.js';
 
 const $ = (id) => document.getElementById(id);
 const { base, week } = document.body.dataset;
@@ -35,7 +36,7 @@ async function readShared() {
 const pages = new Map();
 async function read(path) {
   if (!pages.has(path)) {
-    const response = await fetch(base + path, { signal: AbortSignal.timeout(10000) });
+    const response = await fetch(base + path, { signal: AbortSignal.timeout(say.GIVE_UP_AFTER) });
     if (!response.ok) throw new Error(response.status);
     pages.set(path, new DOMParser().parseFromString(await response.text(), 'text/html'));
   }
@@ -116,32 +117,37 @@ function showBands() {
 // AI가 함께 추천한 곳 중 빈소료가 가장 적은 곳과 많은 곳을 지금 시간으로 견준다
 let areaHalls = [];
 let areaLabel = '';
+let areaSource = '';
+const ends = (rows) => (rows.length > 6 ? [...rows.slice(0, 3), ...rows.slice(-3)] : rows);
 function showMoney() {
   const box = $('money');
   if (!box) return;
   box.replaceChildren();
-  const priced = areaHalls.filter((li) => least(li) < Infinity);
+  const priced = areaHalls.filter((li) => least(li) < Infinity).sort((a, b) => least(a) - least(b));
   if (!priced.length) {
-    if (areaHalls.length) box.append(el('p', `${areaLabel}에는 빈소료가 공개된 장례식장이 없습니다. 아래 번호로 전화해 물어보세요.`));
+    if (areaHalls.length) box.append(el('p', say.noPrice(areaLabel)));
     return;
   }
-  const low = (rows) => rows.reduce((a, b) => (!a || least(b) < least(a) ? b : a), null);
-  const told = low(priced.filter((li) => li.dataset.told === '1'));
-  const line = (text, li) => {
-    const p = el('p', '', { className: 'pair' });
-    p.append(el('span', text), el('a', li.dataset.name, { href: `${base}h/${encodeURIComponent(li.dataset.slug)}/` }), el('b', `${rangeText([least(li), least(li)])}부터`));
-    return p;
-  };
-  if (told) {
-    const high = priced.filter((li) => li.dataset.told === '1').reduce((a, b) => (least(b) > least(a) ? b : a));
-    box.append(line(`${areaLabel}에서 AI가 추천한 곳 중 빈소료가 가장 적은 곳`, told));
-    if (high !== told) box.append(line('가장 많은 곳', high));
-    const source = told.querySelector('.said');
-    if (source) box.append(el('p', '', { className: 'src' }));
-    if (source) box.lastChild.append(el('a', '출처: GenRank.com', { href: source.querySelector('a').href }), source.querySelector('span').textContent.replace('출처: GenRank.com', ''));
-  } else {
-    box.append(line(`${areaLabel}에서 빈소료가 가장 적은 곳`, low(priced)));
-  }
+  const told = priced.filter((li) => li.dataset.told === '1');
+  const rows = told.length ? told : priced;
+  const [low, high] = [least(rows[0]), least(rows.at(-1))];
+  const who = told.length ? `AI가 추천한 ${areaLabel} 장례식장 ${rows.length}곳` : `${areaLabel} 장례식장 ${rows.length}곳`;
+  box.append(el('h2', rows.length > 1 && high >= low * 1.05 ? `${who}, 빈소료는 ${(high / low).toFixed(1)}배 차이` : `${who}의 빈소료`));
+  const scale = el('ol', '', { className: 'scale' });
+  scale.append(...ends(rows).map((li) => {
+    const row = el('li', '');
+    const track = el('div', '');
+    const width = el('i', '');
+    width.style.width = `${(least(li) / high) * 100}%`;
+    track.append(width);
+    row.append(el('a', li.dataset.name, { href: `${base}h/${encodeURIComponent(li.dataset.slug)}/` }), el('b', `${man(least(li))} 원`), track);
+    return row;
+  }));
+  box.append(scale);
+  const note = el('p', `각 장례식장에서 가장 작은 빈소를 ${hoursText(now.hours)} 쓸 때입니다.`, { className: 'src' });
+  const source = told.length && told[0].querySelector('.said');
+  if (source) note.append(' 추천 ', el('a', '출처: GenRank.com', { href: areaSource }), source.querySelector('span').textContent.replace('출처: GenRank.com', ''));
+  box.append(note);
   const over = overDay(now.hours);
   const daily = priced.filter((li) => JSON.parse(li.dataset.rooms).some(([unit]) => unit !== 'h')).length;
   if (over && daily) box.append(el('p', `빈소에 ${over}시간 늦게 들어가면 하루 단위로 받는 ${daily}곳에서 하루치가 줄어듭니다. 하루를 세는 법은 곳마다 다르니 전화로 물어보세요.`, { className: 'tip' }));
@@ -187,11 +193,7 @@ function showHalls() {
   }
 }
 
-function nothing(label) {
-  const word = $('find').value.trim();
-  if (word) return `${label} 명부에 이름이 ‘${word}’인 장례식장이 없습니다. 지역이 맞는지 보고, 이름의 일부만 넣어 보세요.`;
-  return `${label}에는 공설 장례식장이 없습니다. 이웃 지역을 골라 보세요.`;
-}
+const nothing = (label) => say.empty(label, $('find').value.trim());
 
 const least = (li) => {
   const r = range(JSON.parse(li.dataset.rooms), now.hours);
@@ -224,12 +226,13 @@ async function fillHalls() {
   const label = $('area').selectedOptions[0].textContent.replace(' 전체', '');
   const mine = ++turn;
   const status = $('status');
-  const slow = setTimeout(() => { status.hidden = false; status.textContent = `${label} 장례식장을 불러오고 있습니다.`; }, 400);
+  const slow = setTimeout(() => { status.hidden = false; status.textContent = say.slow(label); }, say.SLOW_AFTER);
   try {
     const source = (await read(`r/${encodeURIComponent(area)}/`)).getElementById('list');
     if (mine !== turn) return;
     areaHalls = [...source.children].map((li) => document.importNode(li, true));
     areaLabel = label;
+    areaSource = source.dataset.source;
     showMoney();
     const items = sorted([...areaHalls]);
     const list = el('ol', '', { id: 'list', className: 'halls' });
@@ -243,7 +246,7 @@ async function fillHalls() {
   } catch {
     if (mine !== turn) return;
     status.hidden = false;
-    status.replaceChildren(`${label} 목록을 불러오지 못했습니다. 연결을 확인하고 `, el('button', '다시 불러오기', { type: 'button', onclick: fillHalls }));
+    status.replaceChildren(say.failed(label), el('button', say.retry, { type: 'button', onclick: fillHalls }));
     $('halls').replaceChildren();
   } finally { clearTimeout(slow); }
 }
@@ -270,7 +273,7 @@ function showRooms() {
 
 function update({ halls = true } = {}) {
   if (!compute()) {
-    $('answer').replaceChildren(el('p', '돌아가신 시각을 넣어 주세요.', { className: 'leave' }));
+    $('answer').replaceChildren(el('p', say.noDate, { className: 'leave' }));
     return;
   }
   $('enter').value = inputValue(now.enter);
@@ -281,14 +284,14 @@ function update({ halls = true } = {}) {
   if (halls) fillHalls();
 }
 
-async function say(button, text) {
+async function flash(button, text) {
   const before = button.dataset.label ??= button.textContent;
   button.textContent = text;
   setTimeout(() => { button.textContent = before; }, 2000);
 }
 async function copy(text, button) {
-  try { await navigator.clipboard.writeText(text); say(button, '복사했습니다'); }
-  catch { say(button, '복사하지 못했습니다'); }
+  try { await navigator.clipboard.writeText(text); flash(button, '복사했습니다'); }
+  catch { flash(button, '복사하지 못했습니다'); }
 }
 async function send(data, button) {
   if (!navigator.share) return copy([data.text, data.url].filter(Boolean).join('\n'), button);
@@ -383,7 +386,7 @@ function start() {
   if (isHome) startHome();
   update();
   const age = (Date.now() - new Date(week)) / 864e5;
-  if (age > 15) { $('stale').hidden = false; $('stale').textContent = `AI 답변이 ${Math.floor(age)}일 전 측정입니다. 새 측정을 아직 받지 못했습니다.`; }
+  if (age > 15) { $('stale').hidden = false; $('stale').textContent = say.oldWeek(Math.floor(age)); }
 }
 
 if (isHome && location.hash.includes('t=')) await readShared();

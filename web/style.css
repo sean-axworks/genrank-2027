@@ -50,7 +50,7 @@ summary{cursor:pointer;color:var(--act);text-decoration:underline;text-underline
 .do{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 0}
 button,.call{font:inherit;font-size:16px;min-height:46px;padding:8px 16px;border:1px solid var(--act);border-radius:0;background:none;color:var(--act);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
 .call,#send,#share{background:var(--act);color:#fff}
-.check{min-height:36px;padding:2px 12px;font-size:15px;border-color:var(--line)}
+.check{min-height:44px;padding:2px 12px;font-size:15px;border-color:var(--line)}
 .sort{margin:18px 0 0}
 .sort label{display:flex;align-items:center;gap:10px;white-space:nowrap;color:var(--soft);font-size:15px}
 .sort select{height:44px;color:var(--ink)}
@@ -104,9 +104,14 @@ thead th{color:var(--soft);font-size:15px}
 .slide input{appearance:none;height:44px;padding:0;border:0;background:linear-gradient(var(--ink),var(--ink)) center/100% 2px no-repeat;cursor:pointer}
 .slide input::-webkit-slider-thumb{appearance:none;width:22px;height:34px;background:var(--act);border:0;border-radius:0}
 .slide input::-moz-range-thumb{width:22px;height:34px;background:var(--act);border:0;border-radius:0}
-.pair{display:grid;grid-template-columns:1fr auto;gap:0 14px;margin:0;padding:12px 0;border-top:1px solid var(--line)}
-.pair span{grid-column:1/-1;font-size:15px;color:var(--soft)}
-.pair b{white-space:nowrap}
+#money{margin:0 0 28px}
+#money h2{margin:14px 0 10px;font-size:21px}
+.scale{list-style:none;margin:0 0 12px;padding:0}
+.scale li{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:9px 0;border-top:1px solid var(--line)}
+.scale li a{min-width:0}
+.scale b{white-space:nowrap}
+.scale div{grid-column:1/-1}
+.scale i{display:block;height:9px;background:var(--ink)}
 .tip{padding:12px 0;border-top:1px solid var(--line);margin:0}
 .due{margin:0;font-weight:700}
 #after>h2 .band{display:none}

@@ -105,10 +105,15 @@ def ordered(items):
     return sorted(items, key=lambda h: (-(len(said(h)["by"]) if said(h) else 0), not h["rooms"], h["name"]))
 
 
+def area_source(area):
+    """이 지역의 추천이 나온 GenRank 쪽. 따로 묻지 않은 지역은 장례식장 카테고리."""
+    return f"{GENRANK}/c/{LEAF}" + (f"/r/{area['question']['region']}" if area["question"] else "")
+
+
 def hall_list(area, limit=None):
     rows = ordered(area["halls"])
     more = f'<p class="more"><a href="{url("r", area["slug"])}">{esc(area["label"])} 장례식장 {len(rows)}곳 모두 보기</a></p>' if limit and len(rows) > limit else ""
-    return f'<ol class="halls" id="list">{"".join(item(h) for h in rows[:limit])}</ol>{more}'
+    return f'<ol class="halls" id="list" data-source="{area_source(area)}">{"".join(item(h) for h in rows[:limit])}</ol>{more}'
 
 
 def options(selected):
@@ -145,8 +150,18 @@ def bands():
 <p class="hours" aria-hidden="true"><span>0시</span><span>낮 12시</span><span>24시</span></p>
 <p class="key"><i class="room"></i>빈소를 쓰는 시간 <i class="legal"></i>이때부터 화장할 수 있음</p>
 <label class="slide"><span>빈소 들어가기 <output id="enterout"></output></span><input id="enterslide" type="range" step="1" min="0" max="24"></label>
-<label class="slide"><span>발인 <output id="leaveout"></output></span><input id="leaveslide" type="range" step="1" min="1" max="120"></label></div>
-<div id="money" aria-live="polite"></div>"""
+<label class="slide"><span>발인 <output id="leaveout"></output></span><input id="leaveslide" type="range" step="1" min="1" max="120"></label></div>"""
+
+
+def money(area, hours=28):
+    """AI가 추천한 곳끼리의 빈소료 차이. app.js의 showMoney가 넣은 시각으로 다시 그린다."""
+    rows = sorted(((total(h, hours), h) for h in area["halls"] if h["rooms"] and said(h)), key=lambda r: r[0])
+    low, high = rows[0][0], rows[-1][0]
+    shown = rows if len(rows) <= 6 else rows[:3] + rows[-3:]
+    bars = "".join(f'<li><a href="{url("h", h["slug"])}">{esc(h["name"])}</a><b>{man(won)} 원</b><div><i style="width:{won / high * 100:.0f}%"></i></div></li>' for won, h in shown)
+    return f"""<div id="money" aria-live="polite"><h2>AI가 추천한 {esc(area['label'])} 장례식장 {len(rows)}곳, 빈소료는 {high / low:.1f}배 차이</h2>
+<ol class="scale">{bars}</ol>
+<p class="src">각 장례식장에서 가장 작은 빈소를 {hours}시간 쓸 때입니다. 추천 <a {out(area_source(area))}>출처: GenRank.com</a>, {week_text(week['week'])}</p></div>"""
 
 
 def total(hall, hours):
@@ -207,6 +222,7 @@ def home():
 <section class="ask"><h1 id="head">돌아가신 시각을 넣으면<br>발인까지 할 일과 빈소료가 나옵니다</h1>
 {controls("서울")}
 <div class="answer" id="answer" aria-live="polite"><p class="leave">삼일장은 돌아가신 날을 첫째 날로 세어 셋째 날 아침에 발인합니다.</p></div>
+{money(area)}
 {bands()}
 <p class="keep" id="keep">넣은 시각은 이 기기에 남습니다. 다시 열면 지금 할 일과 남은 시간이 먼저 나옵니다. <button type="button" id="edit" class="link" hidden>시각과 지역 고치기</button></p></section>
 
@@ -353,7 +369,7 @@ def ai_page():
 def main():
     shutil.rmtree(SITE, ignore_errors=True)
     SITE.mkdir()
-    for name in ("app.js", "calc.js", "style.css", "icon.svg", "sw.js"):
+    for name in ("app.js", "calc.js", "states.js", "style.css", "icon.svg", "sw.js"):
         shutil.copy(ROOT / "web" / name, SITE / name)
     shutil.copy(ROOT / "web/fonts/title.woff2", SITE / "title.woff2")
     (SITE / "app.webmanifest").write_text(json.dumps({

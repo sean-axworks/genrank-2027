@@ -44,6 +44,8 @@ SAME = {
     ("seoul-yeongdeungpo", "성애병원장례식장"): "성애장례식장",
     ("wonju", "원주 바른장례식장"): "(주)서원 바른장례식장",
 }
+# 이웃한 시도. 멀리 있는 같은 이름(제주 한마음병원과 사천 한마음병원)을 잇지 않으려고 둔다.
+NEAR = [("서울", "경기", "인천"), ("대전", "세종", "충청"), ("부산", "울산", "경상남"), ("대구", "경상북"), ("광주", "전라남"), ("전북",), ("강원",), ("제주",)]
 TAIL = re.compile(r"(전문)?(장례식장|장례문화원|장례문화센터|장례문화타운|장례예식장|장례원|장례타운|국화원)$")
 HEAD = re.compile(r"^(서울특별시|인천광역시|부산광역시|대구광역시|경기도|강원도|강원특별자치도|경상북도|경상남도|충청북도|충청남도|전라남도|전북특별자치도)(?=.{3})")
 
@@ -58,6 +60,10 @@ def place(question):
 def inside(hall, where):
     sido, gu = where
     return (not sido or hall["sido"].startswith(sido)) and (not gu or hall["gu"].startswith(gu))
+
+
+def near(hall, pool):
+    return any(hall["sido"].startswith(group) and pool[0]["sido"].startswith(group) for group in NEAR)
 
 
 def core(name):
@@ -100,9 +106,9 @@ def link(week, halls):
         for e in q["named"]:
             sure = SAME.get((q["region"], e["name"]))
             hall = next((h for h in pool if h["name"] == sure), None) or best(e["name"], pool, city)
-            if not hall:  # 옆 도시의 시설은 이름이 똑같고 전국에 하나뿐일 때만 잇는다.
+            if not hall:  # 옆 도시의 시설은 이웃한 시도에 있고 이름이 똑같으며 전국에 하나뿐일 때만 잇는다.
                 same = [h for h in halls if core(h["name"]) == core(e["name"]) and len(core(e["name"])) >= 5]
-                hall = same[0] if len(same) == 1 else None
+                hall = same[0] if len(same) == 1 and near(same[0], pool) else None
             row = {"question": q["slug"], "region": q["region"], "by": e["by"], "of": q["answers"], "called": e["name"], "slug": e["slug"], "week": q["week"]}
             if hall:
                 twice = next((m for m in mentions[hall["slug"]] if m["question"] == q["slug"]), None)
