@@ -1,5 +1,5 @@
 {
-"week": "2026-12-20",
+"week": "2026-12-27",
 "questions": [
 {
 "slug": "services-care-funeral--busan",
@@ -7,7 +7,7 @@
 "region": "busan",
 "region_name": "부산광역시",
 "level": "sido",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -18,48 +18,40 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 1,
-"price": 2,
+"phone": 2,
+"price": 1,
 "hourly": 0,
 "law24": 0,
 "cremation": 0,
-"certificate": 1
+"certificate": 0
 },
 "phones": [
+"0513230044",
+"0516016785",
 "0516072990",
 "0516364444",
 "0517905000",
-"0517970133"
+"0518934444"
 ],
 "named": [
 {
 "name": "부산광역시의료원 장례식장",
 "slug": "부산광역시의료원-장례식장-busan",
 "by": [
+"Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Briefing"
-]
-},
-{
-"name": "부산전문장례식장",
-"slug": "부산전문장례식장-busan",
-"by": [
-"Claude Haiku 5.5",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
+"Google AI Overviews"
 ]
 },
 {
 "name": "삼신전문장례식장",
 "slug": "삼신전문장례식장-busan",
 "by": [
+"Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
+"Naver AI Tab"
 ]
 },
 {
@@ -73,38 +65,39 @@
 ]
 },
 {
+"name": "고신대 복음병원 장례식장",
+"slug": "고신대-복음병원-장례식장-busan",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews"
+]
+},
+{
+"name": "동아대학교병원 장례식장",
+"slug": "동아대학교병원-장례식장-busan",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab"
+]
+},
+{
+"name": "부산영락공원",
+"slug": "부산영락공원-busan",
+"by": [
+"Claude Haiku 5.5",
+"Google AI Overviews",
+"Naver AI Briefing"
+]
+},
+{
 "name": "인제대학교해운대백병원 장례식장",
 "slug": "인제대학교해운대백병원-장례식장-busan",
 "by": [
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
-"name": "영락공원장례식장",
-"slug": "영락공원장례식장-busan",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
 "Google AI Overviews"
-]
-},
-{
-"name": "고신대 복음병원 장례식장",
-"slug": "고신대-복음병원-장례식장-busan",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews"
-]
-},
-{
-"name": "구민장례식장",
-"slug": "구민장례식장-busan",
-"by": [
-"Claude Haiku 5.5",
-"Naver AI Tab"
 ]
 },
 {
@@ -116,40 +109,64 @@
 ]
 },
 {
-"name": "동아대학교병원 장례식장",
-"slug": "동아대학교병원-장례식장-busan",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"Naver AI Tab"
-]
-},
-{
 "name": "부산대학교병원 장례식장",
 "slug": "부산대학교병원-장례식장-busan",
 "by": [
-"Gemini 3.5 Flash-Lite",
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite"
+]
+},
+{
+"name": "부산백병원 장례식장",
+"slug": "부산백병원-장례식장-busan",
+"by": [
+"Claude Haiku 5.5",
 "Google AI Overviews"
 ]
 },
 {
-"name": "부산영락공원",
-"slug": "부산영락공원-busan",
+"name": "부산보훈병원 장례식장",
+"slug": "부산보훈병원-장례식장-busan",
 "by": [
 "Claude Haiku 5.5",
-"Naver AI Briefing"
+"Google AI Overviews"
 ]
 },
 {
-"name": "한중프라임장례식장",
-"slug": "한중프라임장례식장-busan",
+"name": "부산성모병원 장례식장",
+"slug": "부산성모병원-장례식장-busan",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite"
+]
+},
+{
+"name": "부산전문장례식장",
+"slug": "부산전문장례식장-busan",
 "by": [
 "Claude Haiku 5.5",
 "Naver AI Tab"
 ]
 },
 {
-"name": "갑을녹산병원장례식장",
-"slug": "갑을녹산병원장례식장-busan",
+"name": "영락공원장례식장",
+"slug": "영락공원장례식장-busan",
+"by": [
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna"
+]
+},
+{
+"name": "좋은강안병원 장례식장",
+"slug": "좋은강안병원-장례식장-busan",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite"
+]
+},
+{
+"name": "강산병원장례식장",
+"slug": "강산병원장례식장-busan",
 "by": [
 "Claude Haiku 5.5"
 ]
@@ -158,26 +175,19 @@
 "name": "괴정병원장례식장",
 "slug": "괴정병원장례식장-busan",
 "by": [
-"Claude Haiku 5.5"
+"Naver AI Tab"
 ]
 },
 {
-"name": "구평예일요양병원장례식장",
-"slug": "구평예일요양병원장례식장-busan",
+"name": "구민장례식장",
+"slug": "구민장례식장-busan",
 "by": [
-"Claude Haiku 5.5"
+"Naver AI Tab"
 ]
 },
 {
-"name": "기장병원장례식장",
-"slug": "기장병원장례식장-busan",
-"by": [
-"Claude Haiku 5.5"
-]
-},
-{
-"name": "네이버 예약",
-"slug": "네이버-예약-busan",
+"name": "금사장례식장",
+"slug": "금사장례식장-busan",
 "by": [
 "Naver AI Tab"
 ]
@@ -190,20 +200,6 @@
 ]
 },
 {
-"name": "동남권원자력의학원 장례식장",
-"slug": "동남권원자력의학원-장례식장-busan",
-"by": [
-"Claude Haiku 5.5"
-]
-},
-{
-"name": "동래봉생병원장례식장",
-"slug": "동래봉생병원장례식장-busan",
-"by": [
-"Naver AI Tab"
-]
-},
-{
 "name": "동의의료원장례식장",
 "slug": "동의의료원장례식장-busan",
 "by": [
@@ -211,31 +207,24 @@
 ]
 },
 {
-"name": "부산백병원 장례식장",
-"slug": "부산백병원-장례식장-busan",
-"by": [
-"Google AI Overviews"
-]
-},
-{
-"name": "부산성모병원 장례식장",
-"slug": "부산성모병원-장례식장-busan",
+"name": "봉생병원장례식장",
+"slug": "봉생병원장례식장-busan",
 "by": [
 "Claude Haiku 5.5"
 ]
 },
 {
-"name": "부산아시아드장례식장",
-"slug": "부산아시아드장례식장-busan",
+"name": "서부산시민장례식장",
+"slug": "서부산시민장례식장-busan",
 "by": [
-"Gemini 3.5 Flash-Lite"
+"Naver AI Tab"
 ]
 },
 {
-"name": "성심장례식장",
-"slug": "성심장례식장-busan",
+"name": "서호병원장례식장",
+"slug": "서호병원장례식장-busan",
 "by": [
-"Google AI Overviews"
+"Claude Haiku 5.5"
 ]
 },
 {
@@ -253,6 +242,13 @@
 ]
 },
 {
+"name": "아시아드 장례식장",
+"slug": "아시아드-장례식장-busan",
+"by": [
+"Gemini 3.5 Flash-Lite"
+]
+},
+{
 "name": "온병원 장례식장",
 "slug": "온병원-장례식장-busan",
 "by": [
@@ -260,22 +256,22 @@
 ]
 },
 {
-"name": "좋은리버뷰요양병원 장례식장",
-"slug": "좋은리버뷰요양병원-장례식장-busan",
+"name": "인창요양병원장례식장",
+"slug": "인창요양병원장례식장-busan",
 "by": [
 "Claude Haiku 5.5"
 ]
 },
 {
-"name": "착한전문장례식장",
-"slug": "착한전문장례식장-busan",
+"name": "좋은삼선병원장례식장",
+"slug": "좋은삼선병원장례식장-busan",
 "by": [
-"Google AI Overviews"
+"Claude Haiku 5.5"
 ]
 },
 {
-"name": "행림병원장례식장",
-"slug": "행림병원장례식장-busan",
+"name": "청십자병원장례식장",
+"slug": "청십자병원장례식장-busan",
 "by": [
 "Claude Haiku 5.5"
 ]
@@ -288,7 +284,7 @@
 "region": "daegu",
 "region_name": "대구광역시",
 "level": "sido",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -300,28 +296,37 @@
 "answers": 6,
 "facts": {
 "phone": 1,
-"price": 1,
+"price": 3,
 "hourly": 0,
 "law24": 0,
 "cremation": 0,
 "certificate": 0
 },
 "phones": [
-"0532002500",
-"0536204647",
-"0538019999",
-"0539614444"
+"0532006464",
+"0536204670",
+"0538019999"
 ],
 "named": [
 {
-"name": "대구전문장례식장",
-"slug": "대구전문장례식장-daegu",
+"name": "대구의료원 국화원 장례식장",
+"slug": "대구의료원-국화원-장례식장-daegu",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "경북대학교병원 장례식장",
+"slug": "경북대학교병원-장례식장-daegu",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab"
+"Google AI Overviews"
 ]
 },
 {
@@ -335,8 +340,18 @@
 ]
 },
 {
-"name": "대구가톨릭대학교병원 장례식장",
-"slug": "대구가톨릭대학교병원-장례식장-daegu",
+"name": "영남대학교의료원 장례식장",
+"slug": "영남대학교의료원-장례식장-daegu",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews"
+]
+},
+{
+"name": "대구전문장례식장",
+"slug": "대구전문장례식장-daegu",
 "by": [
 "Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
@@ -344,29 +359,19 @@
 ]
 },
 {
-"name": "대구의료원 국화원 장례식장",
-"slug": "대구의료원-국화원-장례식장-daegu",
+"name": "대구가톨릭대학교병원 장례식장",
+"slug": "대구가톨릭대학교병원-장례식장-daegu",
 "by": [
-"Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "Google AI Overviews"
 ]
 },
 {
-"name": "칠곡경북대학교병원 장례식장",
-"slug": "칠곡경북대학교병원-장례식장-daegu",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Google AI Overviews"
-]
-},
-{
-"name": "경북대학교병원 장례식장",
-"slug": "경북대학교병원-장례식장-daegu",
+"name": "대구보훈병원장례식장",
+"slug": "대구보훈병원장례식장-daegu",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite"
+"Google AI Overviews"
 ]
 },
 {
@@ -394,31 +399,51 @@
 ]
 },
 {
-"name": "영남대학교의료원 장례식장",
-"slug": "영남대학교의료원-장례식장-daegu",
+"name": "칠곡경북대학교병원 장례식장",
+"slug": "칠곡경북대학교병원-장례식장-daegu",
 "by": [
 "Gemini 3.5 Flash-Lite",
-"GPT-6 Luna"
+"Google AI Overviews"
 ]
 },
 {
-"name": "허병원장례식장",
-"slug": "허병원장례식장-daegu",
-"by": [
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
-"name": "대구병원 장례식장",
-"slug": "대구병원-장례식장-daegu",
+"name": "가톨릭대병원 장례식장",
+"slug": "가톨릭대병원-장례식장-daegu",
 "by": [
 "Claude Haiku 5.5"
 ]
 },
 {
-"name": "대구보훈병원장례식장",
-"slug": "대구보훈병원장례식장-daegu",
+"name": "남대구 전문장례식장",
+"slug": "남대구-전문장례식장-daegu",
+"by": [
+"Gemini 3.5 Flash-Lite"
+]
+},
+{
+"name": "대구 이로운 전문장례식장",
+"slug": "대구-이로운-전문장례식장-daegu",
+"by": [
+"Naver AI Tab"
+]
+},
+{
+"name": "대구가톨릭대학교병원",
+"slug": "대구가톨릭대학교병원-daegu",
+"by": [
+"Naver AI Briefing"
+]
+},
+{
+"name": "대구강남병원장례식장",
+"slug": "대구강남병원장례식장-daegu",
+"by": [
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "대구기독병원장례식장",
+"slug": "대구기독병원장례식장-daegu",
 "by": [
 "Claude Haiku 5.5"
 ]
@@ -438,27 +463,6 @@
 ]
 },
 {
-"name": "드림병원장례식장",
-"slug": "드림병원장례식장-daegu",
-"by": [
-"Claude Haiku 5.5"
-]
-},
-{
-"name": "문요양병원장례식장",
-"slug": "문요양병원장례식장-daegu",
-"by": [
-"Claude Haiku 5.5"
-]
-},
-{
-"name": "백합원",
-"slug": "백합원-daegu",
-"by": [
-"Gemini 3.5 Flash-Lite"
-]
-},
-{
 "name": "삼일병원장례식장",
 "slug": "삼일병원장례식장-daegu",
 "by": [
@@ -466,15 +470,8 @@
 ]
 },
 {
-"name": "성심요양병원장례식장",
-"slug": "성심요양병원장례식장-daegu",
-"by": [
-"Claude Haiku 5.5"
-]
-},
-{
-"name": "수성메트로병원장례식장",
-"slug": "수성메트로병원장례식장-daegu",
+"name": "수성요양병원장례식장",
+"slug": "수성요양병원장례식장-daegu",
 "by": [
 "Claude Haiku 5.5"
 ]
@@ -487,6 +484,13 @@
 ]
 },
 {
+"name": "요셉관",
+"slug": "요셉관-daegu",
+"by": [
+"Gemini 3.5 Flash-Lite"
+]
+},
+{
 "name": "운경의료재단곽병원장례식장",
 "slug": "운경의료재단곽병원장례식장-daegu",
 "by": [
@@ -494,22 +498,29 @@
 ]
 },
 {
-"name": "천주성삼병원장례식장",
-"slug": "천주성삼병원장례식장-daegu",
-"by": [
-"Claude Haiku 5.5"
-]
-},
-{
-"name": "케이병원 장례식장 예지원",
-"slug": "케이병원-장례식장-예지원-daegu",
+"name": "제일효요양병원장례식장",
+"slug": "제일효요양병원장례식장-daegu",
 "by": [
 "Naver AI Tab"
 ]
 },
 {
-"name": "현진시닝 꽃잠 장례식장",
-"slug": "현진시닝-꽃잠-장례식장-daegu",
+"name": "케이마디병원장례식장",
+"slug": "케이마디병원장례식장-daegu",
+"by": [
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "한패밀리병원장례식장",
+"slug": "한패밀리병원장례식장-daegu",
+"by": [
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "현대S바른병원 장례식장",
+"slug": "현대s바른병원-장례식장-daegu",
 "by": [
 "Naver AI Tab"
 ]
@@ -522,7 +533,7 @@
 "region": "daejeon",
 "region_name": "대전광역시",
 "level": "sido",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -533,33 +544,37 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 3,
-"price": 2,
+"phone": 1,
+"price": 1,
 "hourly": 0,
 "law24": 0,
 "cremation": 0,
 "certificate": 0
 },
 "phones": [
-"0422209870",
-"0422854004",
-"0425224444",
-"0425314444",
+"0422808181",
 "0426006660",
-"0426006666",
-"0426113979",
-"0428259494",
-"0429390575"
+"0428259494"
 ],
 "named": [
 {
-"name": "대전보훈병원 장례식장",
-"slug": "대전보훈병원-장례식장-daejeon",
+"name": "건양대병원장례식장",
+"slug": "건양대병원장례식장-daejeon",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
 "Google AI Overviews"
+]
+},
+{
+"name": "대전선병원 장례식장",
+"slug": "대전선병원-장례식장-daejeon",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
@@ -583,30 +598,30 @@
 ]
 },
 {
-"name": "건양대병원장례식장",
-"slug": "건양대병원장례식장-daejeon",
+"name": "가톨릭대학교 대전성모병원 장례식장",
+"slug": "가톨릭대학교-대전성모병원-장례식장-daejeon",
 "by": [
-"Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"Google AI Overviews"
+"Google AI Overviews",
+"Naver AI Tab"
 ]
 },
 {
 "name": "대전을지대학교병원 장례식장",
 "slug": "대전을지대학교병원-장례식장-daejeon",
 "by": [
+"Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
 "Google AI Overviews"
 ]
 },
 {
-"name": "쉴낙원 갈마성심",
-"slug": "쉴낙원-갈마성심-daejeon",
+"name": "충남대학교병원 장례식장",
+"slug": "충남대학교병원-장례식장-daejeon",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"Naver AI Tab"
+"GPT-6 Luna"
 ]
 },
 {
@@ -619,35 +634,27 @@
 ]
 },
 {
-"name": "가톨릭대학교 대전성모병원 장례식장",
-"slug": "가톨릭대학교-대전성모병원-장례식장-daejeon",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews"
-]
-},
-{
-"name": "동부요양병원장례식장",
-"slug": "동부요양병원장례식장-daejeon",
+"name": "근로복지공단대전병원장례식장",
+"slug": "근로복지공단대전병원장례식장-daejeon",
 "by": [
 "Claude Haiku 5.5",
 "Naver AI Tab"
 ]
 },
 {
-"name": "성심장례식장",
-"slug": "성심장례식장-daejeon",
-"by": [
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "충남대학교병원 장례식장",
-"slug": "충남대학교병원-장례식장-daejeon",
+"name": "대전한국병원장례식장",
+"slug": "대전한국병원장례식장-daejeon",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite"
+]
+},
+{
+"name": "쉴낙원 갈마성심",
+"slug": "쉴낙원-갈마성심-daejeon",
+"by": [
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab"
 ]
 },
 {
@@ -658,31 +665,38 @@
 ]
 },
 {
-"name": "근로복지공단대전병원장례식장",
-"slug": "근로복지공단대전병원장례식장-daejeon",
+"name": "나진장례식장",
+"slug": "나진장례식장-daejeon",
+"by": [
+"Naver AI Tab"
+]
+},
+{
+"name": "대전보훈병원 장례식장",
+"slug": "대전보훈병원-장례식장-daejeon",
+"by": [
+"Gemini 3.5 Flash-Lite"
+]
+},
+{
+"name": "대전장례식장(월평동)",
+"slug": "대전장례식장-월평동-daejeon",
 "by": [
 "Claude Haiku 5.5"
 ]
 },
 {
-"name": "대전선병원 장례식장",
-"slug": "대전선병원-장례식장-daejeon",
-"by": [
-"Naver AI Briefing"
-]
-},
-{
-"name": "대전장례식장",
-"slug": "대전장례식장-daejeon",
+"name": "대청병원장례식장",
+"slug": "대청병원장례식장-daejeon",
 "by": [
 "Claude Haiku 5.5"
 ]
 },
 {
-"name": "대전한국병원장례식장",
-"slug": "대전한국병원장례식장-daejeon",
+"name": "동부요양병원장례식장",
+"slug": "동부요양병원장례식장-daejeon",
 "by": [
-"Claude Haiku 5.5"
+"Naver AI Tab"
 ]
 },
 {
@@ -693,17 +707,17 @@
 ]
 },
 {
+"name": "성심장례식장",
+"slug": "성심장례식장-daejeon",
+"by": [
+"Naver AI Tab"
+]
+},
+{
 "name": "유성한가족요양병원장례식장",
 "slug": "유성한가족요양병원장례식장-daejeon",
 "by": [
 "Claude Haiku 5.5"
-]
-},
-{
-"name": "은하수공원장례식장",
-"slug": "은하수공원장례식장-daejeon",
-"by": [
-"Naver AI Briefing"
 ]
 },
 {
@@ -721,7 +735,7 @@
 "region": "gwangju",
 "region_name": "광주광역시",
 "level": "sido",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -732,7 +746,7 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 1,
+"phone": 2,
 "price": 3,
 "hourly": 0,
 "law24": 0,
@@ -741,18 +755,31 @@
 },
 "phones": [
 "0622203352",
-"0625271000",
-"0626064000",
-"0629594444"
+"0625214444",
+"0625724384",
+"0626755000",
+"0629511004",
+"0629594444",
+"0629739164"
 ],
 "named": [
 {
-"name": "천지장례문화원 (광주 서구 매월동)",
-"slug": "천지장례문화원-광주-서구-매월동-gwangju",
+"name": "스카이장례식장",
+"slug": "스카이장례식장-gwangju",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab"
+]
+},
+{
+"name": "광주국빈장례문화원",
+"slug": "광주국빈장례문화원-gwangju",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
 "Naver AI Tab",
 "Naver AI Briefing"
 ]
@@ -762,9 +789,19 @@
 "slug": "광주남문장례식장-gwangju",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
 "Google AI Overviews",
 "Naver AI Tab"
+]
+},
+{
+"name": "광주보훈병원장례식장",
+"slug": "광주보훈병원장례식장-gwangju",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
+"Naver AI Briefing"
 ]
 },
 {
@@ -778,55 +815,11 @@
 ]
 },
 {
-"name": "광주국빈장례문화원",
-"slug": "광주국빈장례문화원-gwangju",
-"by": [
-"GPT-6 Luna",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "광주보훈병원장례식장",
-"slug": "광주보훈병원장례식장-gwangju",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Naver AI Briefing"
-]
-},
-{
 "name": "광주수완장례식장",
 "slug": "광주수완장례식장-gwangju",
 "by": [
+"Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
-"name": "그린장례문화원",
-"slug": "그린장례문화원-gwangju",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "전남대학교병원 장례식장",
-"slug": "전남대학교병원-장례식장-gwangju",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews"
-]
-},
-{
-"name": "금호장례식장",
-"slug": "금호장례식장-gwangju",
-"by": [
-"Claude Haiku 5.5",
 "Naver AI Tab"
 ]
 },
@@ -835,30 +828,55 @@
 "slug": "만평장례식장-광주-광산구-우산동-gwangju",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite"
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab"
 ]
 },
 {
 "name": "브이아이피 장례타운",
 "slug": "브이아이피-장례타운-gwangju",
 "by": [
+"Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
 "Naver AI Tab"
 ]
 },
 {
-"name": "선한병원 장례식장 (광주 서구 무진대로 975)",
-"slug": "선한병원-장례식장-광주-서구-무진대로-975-gwangju",
+"name": "천지장례문화원 (광주 서구 매월동)",
+"slug": "천지장례문화원-광주-서구-매월동-gwangju",
 "by": [
 "Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews"
+]
+},
+{
+"name": "광주영락공원",
+"slug": "광주영락공원-gwangju",
+"by": [
+"Google AI Overviews",
 "Naver AI Briefing"
 ]
 },
 {
-"name": "스카이장례식장",
-"slug": "스카이장례식장-gwangju",
+"name": "그린장례문화원",
+"slug": "그린장례문화원-gwangju",
 "by": [
-"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "광주 첨단종합병원장례식장",
+"slug": "광주-첨단종합병원장례식장-gwangju",
+"by": [
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "광주광역시도시공사 영락사이버추모공원",
+"slug": "광주광역시도시공사-영락사이버추모공원-gwangju",
+"by": [
 "Naver AI Tab"
 ]
 },
@@ -870,10 +888,17 @@
 ]
 },
 {
-"name": "국빈장례문화타운",
-"slug": "국빈장례문화타운-gwangju",
+"name": "광주병원 장례식장",
+"slug": "광주병원-장례식장-gwangju",
 "by": [
 "Claude Haiku 5.5"
+]
+},
+{
+"name": "구호전장례식장",
+"slug": "구호전장례식장-gwangju",
+"by": [
+"Naver AI Tab"
 ]
 },
 {
@@ -891,24 +916,17 @@
 ]
 },
 {
-"name": "베스트장례문화원",
-"slug": "베스트장례문화원-gwangju",
-"by": [
-"Naver AI Tab"
-]
-},
-{
-"name": "빛장례식장",
-"slug": "빛장례식장-gwangju",
-"by": [
-"Naver AI Tab"
-]
-},
-{
 "name": "서광병원장례식장",
 "slug": "서광병원장례식장-gwangju",
 "by": [
 "Claude Haiku 5.5"
+]
+},
+{
+"name": "송정장례식장",
+"slug": "송정장례식장-gwangju",
+"by": [
+"Naver AI Tab"
 ]
 },
 {
@@ -926,8 +944,22 @@
 ]
 },
 {
-"name": "조선대학교병원",
-"slug": "조선대학교병원-gwangju",
+"name": "전남대학교병원 장례식장",
+"slug": "전남대학교병원-장례식장-gwangju",
+"by": [
+"Gemini 3.5 Flash-Lite"
+]
+},
+{
+"name": "천지문화원",
+"slug": "주-천지문화원-gwangju",
+"by": [
+"Naver AI Briefing"
+]
+},
+{
+"name": "학동금호장례식장",
+"slug": "학동금호장례식장-gwangju",
 "by": [
 "Claude Haiku 5.5"
 ]
@@ -947,7 +979,7 @@
 "region": "incheon",
 "region_name": "인천광역시",
 "level": "sido",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -959,16 +991,17 @@
 "answers": 6,
 "facts": {
 "phone": 1,
-"price": 1,
+"price": 2,
 "hourly": 0,
 "law24": 0,
-"cremation": 1,
+"cremation": 0,
 "certificate": 0
 },
 "phones": [
-"0322903501",
+"0324562320",
+"0325011925",
 "0325806662",
-"0328221234",
+"0328191024",
 "0328903180"
 ],
 "named": [
@@ -976,20 +1009,9 @@
 "name": "쉴낙원 인천장례식장",
 "slug": "쉴낙원-인천장례식장-incheon",
 "by": [
-"Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
 "Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "국제성모장례식장",
-"slug": "국제성모장례식장-incheon",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
 "Naver AI Briefing"
 ]
 },
@@ -1004,12 +1026,55 @@
 ]
 },
 {
-"name": "인천적십자병원 장례식장",
-"slug": "인천적십자병원-장례식장-incheon",
+"name": "인천성모장례식장",
+"slug": "인천성모장례식장-incheon",
+"by": [
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "연수장례식장",
+"slug": "연수장례식장-incheon",
 "by": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
-"Google AI Overviews"
+"Naver AI Tab"
+]
+},
+{
+"name": "인천가족공원장례식장",
+"slug": "인천가족공원장례식장-incheon",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna"
+]
+},
+{
+"name": "가천대 길병원 장례식장",
+"slug": "가천대-길병원-장례식장-incheon",
+"by": [
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna"
+]
+},
+{
+"name": "남동스카이장례식장",
+"slug": "남동스카이장례식장-incheon",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite"
+]
+},
+{
+"name": "보람인천장례식장",
+"slug": "보람인천장례식장-incheon",
+"by": [
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab"
 ]
 },
 {
@@ -1021,27 +1086,11 @@
 ]
 },
 {
-"name": "연수장례식장",
-"slug": "연수장례식장-incheon",
+"name": "인천적십자병원 장례식장",
+"slug": "인천적십자병원-장례식장-incheon",
 "by": [
 "Claude Haiku 5.5",
-"Naver AI Tab"
-]
-},
-{
-"name": "인천사랑병원 장례식장",
-"slug": "인천사랑병원-장례식장-incheon",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite"
-]
-},
-{
-"name": "인천세종병원 장례식장",
-"slug": "인천세종병원-장례식장-incheon",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"Naver AI Tab"
+"Google AI Overviews"
 ]
 },
 {
@@ -1053,14 +1102,6 @@
 ]
 },
 {
-"name": "청기와장례식장 송림점",
-"slug": "청기와장례식장-송림점-incheon",
-"by": [
-"Claude Haiku 5.5",
-"Naver AI Tab"
-]
-},
-{
 "name": "검단탑병원장례식장",
 "slug": "검단탑병원장례식장-incheon",
 "by": [
@@ -1068,52 +1109,17 @@
 ]
 },
 {
-"name": "고이장례연구소",
-"slug": "고이장례연구소-incheon",
+"name": "국제성모장례식장",
+"slug": "국제성모장례식장-incheon",
 "by": [
-"Google AI Overviews"
+"Gemini 3.5 Flash-Lite"
 ]
 },
 {
 "name": "나은병원장례식장",
 "slug": "나은병원장례식장-incheon",
 "by": [
-"Gemini 3.5 Flash-Lite"
-]
-},
-{
-"name": "남동스카이장례식장",
-"slug": "남동스카이장례식장-incheon",
-"by": [
 "Claude Haiku 5.5"
-]
-},
-{
-"name": "보람인천장례식장",
-"slug": "보람인천장례식장-incheon",
-"by": [
-"Gemini 3.5 Flash-Lite"
-]
-},
-{
-"name": "서해장례문화원",
-"slug": "서해장례문화원-incheon",
-"by": [
-"Claude Haiku 5.5"
-]
-},
-{
-"name": "성민병원 장례식장",
-"slug": "성민병원-장례식장-incheon",
-"by": [
-"Claude Haiku 5.5"
-]
-},
-{
-"name": "신세계장례식장",
-"slug": "신세계장례식장-incheon",
-"by": [
-"Gemini 3.5 Flash-Lite"
 ]
 },
 {
@@ -1124,24 +1130,10 @@
 ]
 },
 {
-"name": "인천가족공원",
-"slug": "인천가족공원-incheon",
+"name": "인천세종병원 장례식장",
+"slug": "인천세종병원-장례식장-incheon",
 "by": [
-"Gemini 3.5 Flash-Lite"
-]
-},
-{
-"name": "인천삼성장례문화원",
-"slug": "인천삼성장례문화원-incheon",
-"by": [
-"Claude Haiku 5.5"
-]
-},
-{
-"name": "인천성모장례식장",
-"slug": "인천성모장례식장-incheon",
-"by": [
-"Gemini 3.5 Flash-Lite"
+"Naver AI Tab"
 ]
 },
 {
@@ -1152,6 +1144,13 @@
 ]
 },
 {
+"name": "인천연세병원장례식장",
+"slug": "인천연세병원장례식장-incheon",
+"by": [
+"Naver AI Tab"
+]
+},
+{
 "name": "인천온누리장례식장",
 "slug": "인천온누리장례식장-incheon",
 "by": [
@@ -1159,10 +1158,24 @@
 ]
 },
 {
-"name": "인천힘찬종합병원장례식장",
-"slug": "인천힘찬종합병원장례식장-incheon",
+"name": "청기와장례식장 계양점",
+"slug": "청기와장례식장-계양점-incheon",
 "by": [
-"Gemini 3.5 Flash-Lite"
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "청기와장례식장 송림점",
+"slug": "청기와장례식장-송림점-incheon",
+"by": [
+"Google AI Overviews"
+]
+},
+{
+"name": "한림병원장례식장",
+"slug": "한림병원장례식장-incheon",
+"by": [
+"Claude Haiku 5.5"
 ]
 }
 ]
@@ -1173,7 +1186,7 @@
 "region": "jeju",
 "region_name": "제주특별자치도",
 "level": "sido",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -1184,27 +1197,37 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 3,
-"price": 2,
+"phone": 2,
+"price": 3,
 "hourly": 0,
 "law24": 0,
-"cremation": 0,
+"cremation": 1,
 "certificate": 0
 },
 "phones": [
-"0647022580",
 "0647172900",
 "0647202195",
 "0647211000",
 "0647274444",
 "0647303710",
-"0647425000",
 "0647441245",
 "0647844114",
 "0647969644",
 "0647988800"
 ],
 "named": [
+{
+"name": "그랜드중앙장례식장 (에스중앙병원)",
+"slug": "그랜드중앙장례식장-에스중앙병원-jeju",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
 {
 "name": "서귀포의료원 장례식장",
 "slug": "서귀포의료원-장례식장-jeju",
@@ -1218,44 +1241,14 @@
 ]
 },
 {
-"name": "그랜드부민장례식장",
-"slug": "그랜드부민장례식장-jeju",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Briefing"
-]
-},
-{
-"name": "그랜드중앙장례식장 (에스중앙병원)",
-"slug": "그랜드중앙장례식장-에스중앙병원-jeju",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
-"name": "제주대학교병원 장례식장",
-"slug": "제주대학교병원-장례식장-jeju",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Briefing"
-]
-},
-{
 "name": "하귀농협장례식장",
 "slug": "하귀농협장례식장-jeju",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
-"Naver AI Tab"
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
@@ -1264,7 +1257,9 @@
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"Naver AI Tab"
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
@@ -1272,8 +1267,30 @@
 "slug": "혼길-장례식장-jeju",
 "by": [
 "Claude Haiku 5.5",
+"GPT-6 Luna",
 "Google AI Overviews",
-"Naver AI Tab"
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "그랜드부민장례식장",
+"slug": "그랜드부민장례식장-jeju",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
+"Naver AI Briefing"
+]
+},
+{
+"name": "한림정낭장례예식장",
+"slug": "한림정낭장례예식장-jeju",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
@@ -1281,6 +1298,7 @@
 "slug": "김녕농협-장례문화센터-jeju",
 "by": [
 "Claude Haiku 5.5",
+"Naver AI Tab",
 "Naver AI Briefing"
 ]
 },
@@ -1289,7 +1307,17 @@
 "slug": "제주그린장례식장-jeju",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite"
+"Gemini 3.5 Flash-Lite",
+"Naver AI Briefing"
+]
+},
+{
+"name": "제주대학교병원 장례식장",
+"slug": "제주대학교병원-장례식장-jeju",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews"
 ]
 },
 {
@@ -1297,15 +1325,14 @@
 "slug": "제주의료원-장례식장-jeju",
 "by": [
 "Claude Haiku 5.5",
-"GPT-6 Luna"
+"Google AI Overviews"
 ]
 },
 {
-"name": "한림정낭장례예식장",
-"slug": "한림정낭장례예식장-jeju",
+"name": "그린장례식장 (제주시 조천읍 함덕리)",
+"slug": "그린장례식장-제주시-조천읍-함덕리-jeju",
 "by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite"
+"Naver AI Tab"
 ]
 },
 {
@@ -1313,20 +1340,6 @@
 "slug": "부민장례식장-jeju",
 "by": [
 "Naver AI Tab"
-]
-},
-{
-"name": "제주양지공원",
-"slug": "제주양지공원-jeju",
-"by": [
-"Naver AI Briefing"
-]
-},
-{
-"name": "한마음병원장례식장",
-"slug": "한마음병원장례식장-jeju",
-"by": [
-"Claude Haiku 5.5"
 ]
 },
 {
@@ -1344,7 +1357,7 @@
 "region": "sejong",
 "region_name": "세종특별자치시",
 "level": "sido",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -1359,19 +1372,18 @@
 "price": 2,
 "hourly": 0,
 "law24": 0,
-"cremation": 0,
+"cremation": 1,
 "certificate": 0
 },
 "phones": [
 "0448501350",
 "0448634444",
-"0448654441",
 "0448683700"
 ],
 "named": [
 {
-"name": "세종충남대학교병원 장례식장",
-"slug": "세종충남대학교병원-장례식장-sejong",
+"name": "은하수공원장례식장",
+"slug": "은하수공원장례식장-sejong",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
@@ -1382,12 +1394,11 @@
 ]
 },
 {
-"name": "은하수공원장례식장",
-"slug": "은하수공원장례식장-sejong",
+"name": "세종충남대학교병원 장례식장",
+"slug": "세종충남대학교병원-장례식장-sejong",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
 "Google AI Overviews",
 "Naver AI Tab",
 "Naver AI Briefing"
@@ -1405,66 +1416,58 @@
 ]
 },
 {
-"name": "한마음효병원장례식장",
-"slug": "한마음효병원장례식장-sejong",
+"name": "서세종농협 장례식장",
+"slug": "서세종농협-장례식장-sejong",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Briefing"
-]
-},
-{
-"name": "세종연서농협장례식장",
-"slug": "세종연서농협장례식장-sejong",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"Naver AI Briefing"
+"Google AI Overviews"
 ]
 },
 {
 "name": "세종중앙장례식장",
 "slug": "세종중앙장례식장-sejong",
 "by": [
+"Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "Naver AI Briefing"
 ]
 },
 {
-"name": "중앙장례식장",
-"slug": "중앙장례식장-sejong",
+"name": "한마음효병원장례식장",
+"slug": "한마음효병원장례식장-sejong",
 "by": [
-"GPT-6 Luna",
-"Google AI Overviews"
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna"
 ]
 },
 {
-"name": "e하늘 장사정보시스템",
-"slug": "e하늘-장사정보시스템-sejong",
+"name": "21그램 세종점",
+"slug": "21그램-세종점-sejong",
 "by": [
-"Gemini 3.5 Flash-Lite"
+"Naver AI Tab"
 ]
 },
 {
-"name": "서세종농협 장례식장",
-"slug": "서세종농협-장례식장-sejong",
+"name": "쉴낙원 장례식장 (세종충남대학교병원)",
+"slug": "쉴낙원-장례식장-세종충남대학교병원-sejong",
 "by": [
-"Claude Haiku 5.5"
-]
-},
-{
-"name": "세종시추모의집",
-"slug": "세종시추모의집-sejong",
-"by": [
-"Naver AI Briefing"
+"GPT-6 Luna"
 ]
 },
 {
 "name": "중앙요양병원중앙장례식장",
 "slug": "중앙요양병원중앙장례식장-sejong",
 "by": [
-"Claude Haiku 5.5"
+"Google AI Overviews"
+]
+},
+{
+"name": "포포즈 세종점",
+"slug": "포포즈-세종점-sejong",
+"by": [
+"Naver AI Tab"
 ]
 }
 ]
@@ -1475,7 +1478,7 @@
 "region": "ulsan",
 "region_name": "울산광역시",
 "level": "sido",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -1486,34 +1489,42 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 1,
+"phone": 2,
 "price": 2,
 "hourly": 0,
 "law24": 0,
-"cremation": 0,
+"cremation": 2,
 "certificate": 0
 },
 "phones": [
+"0522207799",
+"0522271024",
+"0522411440",
 "0522508444",
-"0522549702",
+"0522553800",
+"0522567444",
+"0522601006",
+"0522651005",
+"0522690119",
+"0522694444",
 "0522721111",
 "0522808400"
 ],
 "named": [
 {
-"name": "울산대학교병원 장례식장",
-"slug": "울산대학교병원-장례식장-ulsan",
+"name": "울산병원 장례식장",
+"slug": "울산병원-장례식장-ulsan",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
 "Google AI Overviews",
+"Naver AI Tab",
 "Naver AI Briefing"
 ]
 },
 {
-"name": "울산병원 장례식장",
-"slug": "울산병원-장례식장-ulsan",
+"name": "울산국화원장례식장",
+"slug": "울산국화원장례식장-ulsan",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
@@ -1522,11 +1533,21 @@
 ]
 },
 {
+"name": "울산대학교병원 장례식장",
+"slug": "울산대학교병원-장례식장-ulsan",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews"
+]
+},
+{
 "name": "울산영락원",
 "slug": "울산영락원-ulsan",
 "by": [
 "Claude Haiku 5.5",
-"GPT-6 Luna",
+"Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
 "Naver AI Tab"
 ]
@@ -1542,18 +1563,8 @@
 ]
 },
 {
-"name": "울산하늘공원 (장례식장)",
-"slug": "울산하늘공원-장례식장-ulsan-2",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Naver AI Briefing"
-]
-},
-{
-"name": "울산국화원장례식장",
-"slug": "울산국화원장례식장-ulsan",
+"name": "굿모닝병원장례식장",
+"slug": "굿모닝병원장례식장-ulsan",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
@@ -1565,15 +1576,56 @@
 "slug": "울산시티병원장례식장-ulsan",
 "by": [
 "Claude Haiku 5.5",
+"GPT-6 Luna",
+"Naver AI Tab"
+]
+},
+{
+"name": "울산하늘공원 (장례식장)",
+"slug": "울산하늘공원-장례식장-ulsan-2",
+"by": [
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
+"Naver AI Tab"
+]
+},
+{
+"name": "남울산보람국화원",
+"slug": "남울산보람국화원-ulsan",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite"
+]
+},
+{
+"name": "동강병원 장례식장",
+"slug": "동강병원-장례식장-ulsan",
+"by": [
+"Gemini 3.5 Flash-Lite",
 "GPT-6 Luna"
 ]
 },
 {
-"name": "좋은삼정병원 장례예식장",
-"slug": "좋은삼정병원-장례예식장-ulsan",
+"name": "울산 제일병원장례식장",
+"slug": "울산-제일병원장례식장-ulsan",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite"
+"Naver AI Tab"
+]
+},
+{
+"name": "울산하늘공원",
+"slug": "울산하늘공원-ulsan",
+"by": [
+"Claude Haiku 5.5",
+"GPT-6 Luna"
+]
+},
+{
+"name": "21세기좋은병원장례식장",
+"slug": "21세기좋은병원장례식장-ulsan",
+"by": [
+"Claude Haiku 5.5"
 ]
 },
 {
@@ -1584,24 +1636,17 @@
 ]
 },
 {
-"name": "굿모닝병원장례식장",
-"slug": "굿모닝병원장례식장-ulsan",
+"name": "남울산전문장례식장",
+"slug": "남울산전문장례식장-ulsan",
+"by": [
+"Naver AI Tab"
+]
+},
+{
+"name": "동천동강병원 국화원",
+"slug": "동천동강병원-국화원-ulsan",
 "by": [
 "Claude Haiku 5.5"
-]
-},
-{
-"name": "남울산보람국화원",
-"slug": "남울산보람국화원-ulsan",
-"by": [
-"Gemini 3.5 Flash-Lite"
-]
-},
-{
-"name": "동강병원 장례식장",
-"slug": "동강병원-장례식장-ulsan",
-"by": [
-"Gemini 3.5 Flash-Lite"
 ]
 },
 {
@@ -1612,8 +1657,15 @@
 ]
 },
 {
-"name": "울산 제일병원장례식장",
-"slug": "울산-제일병원장례식장-ulsan",
+"name": "북울산국화원",
+"slug": "북울산국화원-ulsan",
+"by": [
+"Gemini 3.5 Flash-Lite"
+]
+},
+{
+"name": "언양병원장례식장",
+"slug": "언양병원장례식장-ulsan",
 "by": [
 "Claude Haiku 5.5"
 ]
@@ -1626,10 +1678,10 @@
 ]
 },
 {
-"name": "울산하늘공원",
-"slug": "울산하늘공원-ulsan",
+"name": "좋은삼정병원 장례예식장",
+"slug": "좋은삼정병원-장례예식장-ulsan",
 "by": [
-"Google AI Overviews"
+"Claude Haiku 5.5"
 ]
 },
 {
@@ -1647,7 +1699,7 @@
 "region": "asan",
 "region_name": "아산시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -1666,9 +1718,12 @@
 "certificate": 0
 },
 "phones": [
+"0415314444",
 "0415441500",
 "0415454444",
+"0415474444",
 "0415487444",
+"0415491044",
 "0415494441"
 ],
 "named": [
@@ -1685,12 +1740,33 @@
 ]
 },
 {
+"name": "배방장례식장",
+"slug": "배방장례식장-asan",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
 "name": "아산충무병원 국화원장례식장",
 "slug": "아산충무병원-국화원장례식장-asan",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "온양장례식장",
+"slug": "온양장례식장-asan",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
 "Naver AI Tab",
 "Naver AI Briefing"
@@ -1702,37 +1778,7 @@
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "배방장례식장",
-"slug": "배방장례식장-asan",
-"by": [
-"Claude Haiku 5.5",
 "GPT-6 Luna",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "온양장례식장",
-"slug": "온양장례식장-asan",
-"by": [
-"Claude Haiku 5.5",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "한국병원 장례식장",
-"slug": "한국병원-장례식장-asan",
-"by": [
-"Claude Haiku 5.5",
-"Google AI Overviews",
 "Naver AI Tab",
 "Naver AI Briefing"
 ]
@@ -1742,14 +1788,17 @@
 "slug": "아산유리요양병원-장례식장-asan",
 "by": [
 "Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
 "Naver AI Briefing"
 ]
 },
 {
-"name": "미래한국병원장례식장",
-"slug": "미래한국병원장례식장-asan",
+"name": "한국병원 장례식장",
+"slug": "한국병원-장례식장-asan",
 "by": [
-"Claude Haiku 5.5"
+"Claude Haiku 5.5",
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
@@ -1765,13 +1814,6 @@
 "by": [
 "Google AI Overviews"
 ]
-},
-{
-"name": "천안하늘공원",
-"slug": "천안하늘공원-asan",
-"by": [
-"Gemini 3.5 Flash-Lite"
-]
 }
 ]
 },
@@ -1781,7 +1823,7 @@
 "region": "busan-haeundae",
 "region_name": "해운대구",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -1793,7 +1835,7 @@
 "answers": 6,
 "facts": {
 "phone": 3,
-"price": 3,
+"price": 2,
 "hourly": 0,
 "law24": 0,
 "cremation": 0,
@@ -1801,8 +1843,10 @@
 },
 "phones": [
 "0515251024",
+"0517114400",
 "0517475600",
-"0518934444"
+"0518934444",
+"0519871024"
 ],
 "named": [
 {
@@ -1832,7 +1876,6 @@
 "name": "성심장례식장",
 "slug": "성심장례식장-busan-haeundae",
 "by": [
-"Claude Haiku 5.5",
 "GPT-6 Luna",
 "Google AI Overviews",
 "Naver AI Briefing"
@@ -1842,6 +1885,7 @@
 "name": "해운대성심요양병원 장례식장",
 "slug": "해운대성심요양병원-장례식장-busan-haeundae",
 "by": [
+"Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "Naver AI Tab"
 ]
@@ -1868,6 +1912,13 @@
 ]
 },
 {
+"name": "착한전문장례식장",
+"slug": "착한전문장례식장-busan-haeundae",
+"by": [
+"Google AI Overviews"
+]
+},
+{
 "name": "투헤븐토탈장례서비스",
 "slug": "투헤븐토탈장례서비스-busan-haeundae",
 "by": [
@@ -1889,7 +1940,7 @@
 "region": "changwon",
 "region_name": "창원시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -1900,21 +1951,16 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 2,
-"price": 3,
+"phone": 1,
+"price": 1,
 "hourly": 0,
 "law24": 0,
-"cremation": 1,
+"cremation": 0,
 "certificate": 0
 },
 "phones": [
 "0552251200",
-"0552444444",
 "0552491700",
-"0552701900",
-"0555403700",
-"0555487760",
-"0555518000",
 "0557120930"
 ],
 "named": [
@@ -1931,13 +1977,14 @@
 ]
 },
 {
-"name": "경상남도 마산의료원 장례식장",
-"slug": "경상남도-마산의료원-장례식장-changwon",
+"name": "창원한마음병원 장례식장",
+"slug": "창원한마음병원-장례식장-changwon",
 "by": [
 "Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab"
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
@@ -1946,39 +1993,6 @@
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"Naver AI Tab"
-]
-},
-{
-"name": "창원파티마병원 장례식장",
-"slug": "창원파티마병원-장례식장-changwon",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
-"name": "창원한마음병원 장례식장",
-"slug": "창원한마음병원-장례식장-changwon",
-"by": [
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
-"name": "늘푸른장례식장",
-"slug": "늘푸른장례식장-changwon",
-"by": [
-"Claude Haiku 5.5",
-"GPT-6 Luna"
-]
-},
-{
-"name": "세광병원장례식장",
-"slug": "세광병원장례식장-changwon",
-"by": [
 "Google AI Overviews",
 "Naver AI Tab"
 ]
@@ -1988,19 +2002,44 @@
 "slug": "창원경상국립대학교병원-장례식장-changwon",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite"
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews"
 ]
 },
 {
-"name": "동마산장례식장",
-"slug": "동마산장례식장-changwon",
+"name": "늘푸른장례식장",
+"slug": "늘푸른장례식장-changwon",
 "by": [
-"Naver AI Tab"
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite"
 ]
 },
 {
 "name": "동창원장례식장",
 "slug": "동창원장례식장-changwon",
+"by": [
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "창원파티마병원 장례식장",
+"slug": "창원파티마병원-장례식장-changwon",
+"by": [
+"Google AI Overviews",
+"Naver AI Briefing"
+]
+},
+{
+"name": "경상남도 마산의료원 장례식장",
+"slug": "경상남도-마산의료원-장례식장-changwon",
+"by": [
+"GPT-6 Luna"
+]
+},
+{
+"name": "동마산장례식장",
+"slug": "동마산장례식장-changwon",
 "by": [
 "Naver AI Tab"
 ]
@@ -2016,28 +2055,7 @@
 "name": "연세에스병원 장례식장",
 "slug": "연세에스병원-장례식장-changwon",
 "by": [
-"Naver AI Tab"
-]
-},
-{
-"name": "정다운병원장례식장",
-"slug": "정다운병원장례식장-changwon",
-"by": [
-"Google AI Overviews"
-]
-},
-{
-"name": "진해연세병원 장례식장",
-"slug": "진해연세병원-장례식장-changwon",
-"by": [
-"Google AI Overviews"
-]
-},
-{
-"name": "창원경상국립대학교병원",
-"slug": "창원경상국립대학교병원-changwon",
-"by": [
-"Naver AI Briefing"
+"Claude Haiku 5.5"
 ]
 }
 ]
@@ -2048,7 +2066,7 @@
 "region": "cheonan",
 "region_name": "천안시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -2059,20 +2077,18 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 3,
-"price": 2,
+"phone": 2,
+"price": 3,
 "hourly": 0,
-"law24": 1,
+"law24": 0,
 "cremation": 0,
 "certificate": 0
 },
 "phones": [
-"0415234444",
 "0415295140",
 "0415507474",
 "0415538000",
 "0415624444",
-"0415702444",
 "0415707099",
 "0415784325",
 "0415854000",
@@ -2092,23 +2108,35 @@
 ]
 },
 {
-"name": "순천향대 천안병원 장례식장",
-"slug": "순천향대-천안병원-장례식장-cheonan",
+"name": "천안하늘공원장례식장",
+"slug": "천안하늘공원장례식장-cheonan",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
 "Google AI Overviews",
-"Naver AI Tab"
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
-"name": "천안하늘공원장례식장",
-"slug": "천안하늘공원장례식장-cheonan",
+"name": "순천향대 천안병원 장례식장",
+"slug": "순천향대-천안병원-장례식장-cheonan",
 "by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "천안의료원 장례식장",
+"slug": "천안의료원-장례식장-cheonan",
+"by": [
+"Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
-"Google AI Overviews",
 "Naver AI Tab",
 "Naver AI Briefing"
 ]
@@ -2119,15 +2147,6 @@
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
-"name": "남천안장례식장",
-"slug": "남천안장례식장-cheonan",
-"by": [
-"Claude Haiku 5.5",
 "Google AI Overviews",
 "Naver AI Tab"
 ]
@@ -2159,11 +2178,35 @@
 ]
 },
 {
-"name": "천안의료원 장례식장",
-"slug": "천안의료원-장례식장-cheonan",
+"name": "남천안장례식장",
+"slug": "남천안장례식장-cheonan",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite"
+"Naver AI Tab"
+]
+},
+{
+"name": "중앙장례식장",
+"slug": "중앙장례식장-cheonan",
+"by": [
+"Claude Haiku 5.5",
+"Naver AI Tab"
+]
+},
+{
+"name": "천안추모공원",
+"slug": "천안추모공원-cheonan",
+"by": [
+"Claude Haiku 5.5",
+"Google AI Overviews"
+]
+},
+{
+"name": "호두나무요양병원 (로고스장례식장)",
+"slug": "호두나무요양병원-로고스장례식장-cheonan",
+"by": [
+"Claude Haiku 5.5",
+"Naver AI Tab"
 ]
 },
 {
@@ -2174,20 +2217,6 @@
 ]
 },
 {
-"name": "성월장례문화원",
-"slug": "성월장례문화원-cheonan",
-"by": [
-"Google AI Overviews"
-]
-},
-{
-"name": "중앙장례식장",
-"slug": "중앙장례식장-cheonan",
-"by": [
-"Naver AI Tab"
-]
-},
-{
 "name": "천안시민장례식장",
 "slug": "천안시민장례식장-cheonan",
 "by": [
@@ -2195,29 +2224,8 @@
 ]
 },
 {
-"name": "천안추모공원",
-"slug": "천안추모공원-cheonan",
-"by": [
-"Google AI Overviews"
-]
-},
-{
 "name": "천안충무병원 국화원장례식장",
 "slug": "천안충무병원-국화원장례식장-cheonan",
-"by": [
-"Gemini 3.5 Flash-Lite"
-]
-},
-{
-"name": "천안충무병원국화원",
-"slug": "천안충무병원국화원-cheonan",
-"by": [
-"Gemini 3.5 Flash-Lite"
-]
-},
-{
-"name": "천지향 장례식장",
-"slug": "천지향-장례식장-cheonan",
 "by": [
 "Gemini 3.5 Flash-Lite"
 ]
@@ -2230,7 +2238,7 @@
 "region": "cheongju",
 "region_name": "청주시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -2241,22 +2249,47 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 3,
-"price": 1,
+"phone": 2,
+"price": 2,
 "hourly": 0,
 "law24": 0,
-"cremation": 1,
+"cremation": 2,
 "certificate": 0
 },
 "phones": [
 "0432105444",
 "0432214004",
 "0432696969",
+"0432708578",
+"0432790114",
 "0432790144",
-"0432914444",
-"0432969696"
+"0432914444"
 ],
 "named": [
+{
+"name": "청주시장례식장",
+"slug": "청주시장례식장-cheongju",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "충북대병원 장례식장",
+"slug": "충북대병원-장례식장-cheongju",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
 {
 "name": "청주성모병원 장례식장",
 "slug": "청주성모병원-장례식장-cheongju",
@@ -2266,17 +2299,6 @@
 "GPT-6 Luna",
 "Google AI Overviews",
 "Naver AI Tab"
-]
-},
-{
-"name": "청주시장례식장",
-"slug": "청주시장례식장-cheongju",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
 ]
 },
 {
@@ -2291,11 +2313,11 @@
 ]
 },
 {
-"name": "충북대병원 장례식장",
-"slug": "충북대병원-장례식장-cheongju",
+"name": "청주참사랑장례식장",
+"slug": "청주참사랑장례식장-cheongju",
 "by": [
 "Claude Haiku 5.5",
-"Google AI Overviews",
+"Gemini 3.5 Flash-Lite",
 "Naver AI Tab",
 "Naver AI Briefing"
 ]
@@ -2305,17 +2327,17 @@
 "slug": "청주탑요양병원장례식장-cheongju",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Naver AI Tab"
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
 "name": "하나노인전문병원 장례식장",
 "slug": "하나노인전문병원-장례식장-cheongju",
 "by": [
-"Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"Google AI Overviews"
+"Google AI Overviews",
+"Naver AI Tab"
 ]
 },
 {
@@ -2328,32 +2350,26 @@
 ]
 },
 {
-"name": "청주참사랑장례식장",
-"slug": "청주참사랑장례식장-cheongju",
-"by": [
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
 "name": "목련공원 (청주)",
 "slug": "목련공원-청주-cheongju",
 "by": [
+"Google AI Overviews",
 "Naver AI Briefing"
-]
-},
-{
-"name": "청주 하나장례식장",
-"slug": "청주-하나장례식장-cheongju",
-"by": [
-"Gemini 3.5 Flash-Lite"
 ]
 },
 {
 "name": "청주병원장례식장",
 "slug": "청주병원장례식장-cheongju",
 "by": [
+"Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite"
+]
+},
+{
+"name": "대청의전",
+"slug": "대청의전-cheongju",
+"by": [
+"Naver AI Tab"
 ]
 },
 {
@@ -2378,7 +2394,7 @@
 "region": "chuncheon",
 "region_name": "춘천시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -2418,6 +2434,18 @@
 ]
 },
 {
+"name": "춘천시민장례식장",
+"slug": "춘천시민장례식장-chuncheon",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
 "name": "강원대학교병원 장례식장",
 "slug": "강원대학교병원-장례식장-chuncheon",
 "by": [
@@ -2429,25 +2457,14 @@
 ]
 },
 {
-"name": "춘천시민장례식장",
-"slug": "춘천시민장례식장-chuncheon",
-"by": [
-"Claude Haiku 5.5",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
 "name": "춘천안식원장례식장",
 "slug": "춘천안식원장례식장-chuncheon",
 "by": [
+"Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
 "Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
+"Naver AI Tab"
 ]
 },
 {
@@ -2455,7 +2472,6 @@
 "slug": "춘천장례식장-chuncheon",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
 "Naver AI Tab",
 "Naver AI Briefing"
@@ -2466,9 +2482,15 @@
 "slug": "춘천호반장례식장-chuncheon",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
 "Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "춘천안식원",
+"slug": "춘천안식원-chuncheon",
+"by": [
 "Naver AI Briefing"
 ]
 }
@@ -2480,7 +2502,7 @@
 "region": "gangneung",
 "region_name": "강릉시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -2491,18 +2513,20 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 2,
-"price": 3,
-"hourly": 1,
+"phone": 3,
+"price": 1,
+"hourly": 0,
 "law24": 0,
-"cremation": 0,
+"cremation": 1,
 "certificate": 0
 },
 "phones": [
+"0336101200",
 "0336101444",
 "0336103895",
-"0336417100",
-"0336490135",
+"0336444440",
+"0336458888",
+"0336490169",
 "0336506165",
 "0336624440"
 ],
@@ -2538,7 +2562,6 @@
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
-"Google AI Overviews",
 "Naver AI Tab",
 "Naver AI Briefing"
 ]
@@ -2559,15 +2582,42 @@
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"Naver AI Tab",
+"Naver AI Tab"
+]
+},
+{
+"name": "e하늘 장사정보시스템",
+"slug": "e하늘-장사정보시스템-gangneung",
+"by": [
 "Naver AI Briefing"
 ]
 },
 {
-"name": "강릉고려병원 장례식장",
-"slug": "강릉고려병원-장례식장-gangneung",
+"name": "강릉솔향하늘길",
+"slug": "강릉솔향하늘길-gangneung",
 "by": [
-"Gemini 3.5 Flash-Lite"
+"Naver AI Briefing"
+]
+},
+{
+"name": "강릉장례식장",
+"slug": "강릉장례식장-gangneung",
+"by": [
+"Google AI Overviews"
+]
+},
+{
+"name": "강릉펫사랑",
+"slug": "강릉펫사랑-gangneung",
+"by": [
+"Google AI Overviews"
+]
+},
+{
+"name": "강원특별자치도 강릉의료원장례식장",
+"slug": "강원특별자치도-강릉의료원장례식장-gangneung",
+"by": [
+"Google AI Overviews"
 ]
 }
 ]
@@ -2578,7 +2628,7 @@
 "region": "gg-ansan",
 "region_name": "안산시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -2589,21 +2639,18 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 3,
-"price": 2,
+"phone": 2,
+"price": 3,
 "hourly": 0,
 "law24": 0,
-"cremation": 0,
+"cremation": 1,
 "certificate": 0
 },
 "phones": [
 "0314062000",
 "0314114441",
 "0314194400",
-"0314374000",
-"0314394444",
 "0314854422",
-"0314874444",
 "0314954000",
 "0315014444"
 ],
@@ -2637,8 +2684,7 @@
 "by": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
-"Naver AI Tab",
-"Naver AI Briefing"
+"Naver AI Tab"
 ]
 },
 {
@@ -2654,8 +2700,57 @@
 "name": "안산장례식장",
 "slug": "안산장례식장-gg-ansan",
 "by": [
-"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
+"Naver AI Tab"
+]
+},
+{
+"name": "한사랑병원 장례문화센터",
+"slug": "한사랑병원-장례문화센터-gg-ansan",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab"
+]
+},
+{
+"name": "근로복지공단 안산병원 장례문화원",
+"slug": "근로복지공단-안산병원-장례문화원-gg-ansan",
+"by": [
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab"
+]
+},
+{
+"name": "단원병원장례문화원",
+"slug": "단원병원장례문화원-gg-ansan",
+"by": [
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab"
+]
+},
+{
+"name": "동안산병원 장례식장",
+"slug": "동안산병원-장례식장-gg-ansan",
+"by": [
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab"
+]
+},
+{
+"name": "안산시민장례문화원",
+"slug": "안산시민장례문화원-gg-ansan",
+"by": [
+"Claude Haiku 5.5",
+"GPT-6 Luna"
+]
+},
+{
+"name": "안산중앙요양병원 장례식장",
+"slug": "안산중앙요양병원-장례식장-gg-ansan",
+"by": [
+"Gemini 3.5 Flash-Lite",
 "Naver AI Tab"
 ]
 },
@@ -2664,38 +2759,7 @@
 "slug": "한도병원장례식장-gg-ansan",
 "by": [
 "Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
-"name": "안산시민장례문화원",
-"slug": "안산시민장례문화원-gg-ansan",
-"by": [
-"GPT-6 Luna",
 "Google AI Overviews"
-]
-},
-{
-"name": "한사랑병원 장례문화센터",
-"slug": "한사랑병원-장례문화센터-gg-ansan",
-"by": [
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
-"name": "국화향기 장례식장",
-"slug": "국화향기-장례식장-gg-ansan",
-"by": [
-"Claude Haiku 5.5"
-]
-},
-{
-"name": "동안산병원 장례식장",
-"slug": "동안산병원-장례식장-gg-ansan",
-"by": [
-"Naver AI Tab"
 ]
 },
 {
@@ -2703,13 +2767,6 @@
 "slug": "안산온누리병원장례식장-gg-ansan",
 "by": [
 "Claude Haiku 5.5"
-]
-},
-{
-"name": "안산중앙요양병원 장례식장",
-"slug": "안산중앙요양병원-장례식장-gg-ansan",
-"by": [
-"Gemini 3.5 Flash-Lite"
 ]
 }
 ]
@@ -2720,7 +2777,7 @@
 "region": "gg-bucheon",
 "region_name": "부천시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -2732,7 +2789,7 @@
 "answers": 6,
 "facts": {
 "phone": 3,
-"price": 2,
+"price": 3,
 "hourly": 0,
 "law24": 0,
 "cremation": 0,
@@ -2741,26 +2798,15 @@
 "phones": [
 "0323273060",
 "0323274444",
-"0323401444",
 "0323407300",
 "0323461164",
 "0326510444",
+"0326621024",
 "0326661002",
-"0326664440"
+"0326664440",
+"0326784242"
 ],
 "named": [
-{
-"name": "순천향부천병원장례식장",
-"slug": "순천향부천병원장례식장-gg-bucheon",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
 {
 "name": "부천성모병원장례식장",
 "slug": "부천성모병원장례식장-gg-bucheon",
@@ -2769,7 +2815,18 @@
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
 "Google AI Overviews",
-"Naver AI Briefing"
+"Naver AI Tab"
+]
+},
+{
+"name": "부천세종병원 장례식장",
+"slug": "부천세종병원-장례식장-gg-bucheon",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab"
 ]
 },
 {
@@ -2795,21 +2852,37 @@
 ]
 },
 {
+"name": "순천향부천병원장례식장",
+"slug": "순천향부천병원장례식장-gg-bucheon",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Naver AI Tab"
+]
+},
+{
 "name": "뉴대성병원장례식장",
 "slug": "뉴대성병원장례식장-gg-bucheon",
 "by": [
 "Claude Haiku 5.5",
-"Naver AI Tab",
-"Naver AI Briefing"
+"Naver AI Tab"
 ]
 },
 {
-"name": "부천세종병원 장례식장",
-"slug": "부천세종병원-장례식장-gg-bucheon",
+"name": "다니엘병원장례식장",
+"slug": "다니엘병원장례식장-gg-bucheon",
 "by": [
 "Claude Haiku 5.5",
-"GPT-6 Luna",
-"Google AI Overviews"
+"Naver AI Tab"
+]
+},
+{
+"name": "화성 함백산추모공원",
+"slug": "화성-함백산추모공원-gg-bucheon",
+"by": [
+"Google AI Overviews",
+"Naver AI Briefing"
 ]
 },
 {
@@ -2821,20 +2894,6 @@
 ]
 },
 {
-"name": "다니엘병원장례식장",
-"slug": "다니엘병원장례식장-gg-bucheon",
-"by": [
-"Claude Haiku 5.5"
-]
-},
-{
-"name": "베스티안부천병원장례식장",
-"slug": "베스티안부천병원장례식장-gg-bucheon",
-"by": [
-"Claude Haiku 5.5"
-]
-},
-{
 "name": "부천시립 장안추모공원",
 "slug": "부천시립-장안추모공원-gg-bucheon",
 "by": [
@@ -2842,17 +2901,10 @@
 ]
 },
 {
-"name": "세일장례식장",
-"slug": "세일장례식장-gg-bucheon",
+"name": "에노스장례",
+"slug": "에노스장례-gg-bucheon",
 "by": [
-"Google AI Overviews"
-]
-},
-{
-"name": "화성 함백산추모공원",
-"slug": "화성-함백산추모공원-gg-bucheon",
-"by": [
-"Google AI Overviews"
+"Naver AI Briefing"
 ]
 }
 ]
@@ -2863,7 +2915,7 @@
 "region": "gg-bundang",
 "region_name": "성남시 분당구",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -2874,16 +2926,16 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 3,
+"phone": 2,
 "price": 2,
-"hourly": 1,
+"hourly": 0,
 "law24": 0,
 "cremation": 0,
 "certificate": 0
 },
 "phones": [
 "0317084444",
-"0317520404",
+"0317090404",
 "0317806170",
 "0317871500"
 ],
@@ -2928,7 +2980,7 @@
 "slug": "성모장례식장-gg-bundang",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
 "Naver AI Tab",
 "Naver AI Briefing"
 ]
@@ -2941,10 +2993,17 @@
 ]
 },
 {
-"name": "성남시장례문화사업소",
-"slug": "성남시장례문화사업소-gg-bundang",
+"name": "성남소망장례식장",
+"slug": "성남소망장례식장-gg-bundang",
 "by": [
-"Google AI Overviews"
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "성남시의료원장례식장",
+"slug": "성남시의료원장례식장-gg-bundang",
+"by": [
+"Claude Haiku 5.5"
 ]
 }
 ]
@@ -2955,7 +3014,7 @@
 "region": "gg-gimpo",
 "region_name": "김포시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -2969,7 +3028,7 @@
 "phone": 2,
 "price": 2,
 "hourly": 0,
-"law24": 2,
+"law24": 0,
 "cremation": 0,
 "certificate": 0
 },
@@ -2981,30 +3040,6 @@
 "0319991444"
 ],
 "named": [
-{
-"name": "김포우리병원 장례식장",
-"slug": "김포우리병원-장례식장-gg-gimpo",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "뉴고려병원 장례식장",
-"slug": "뉴고려병원-장례식장-gg-gimpo",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
 {
 "name": "쉴낙원 김포장례식장",
 "slug": "쉴낙원-김포장례식장-gg-gimpo",
@@ -3018,12 +3053,23 @@
 ]
 },
 {
-"name": "아너스힐병원 장례식장",
-"slug": "아너스힐병원-장례식장-gg-gimpo",
+"name": "김포우리병원 장례식장",
+"slug": "김포우리병원-장례식장-gg-gimpo",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
 "Google AI Overviews",
+"Naver AI Briefing"
+]
+},
+{
+"name": "뉴고려병원 장례식장",
+"slug": "뉴고려병원-장례식장-gg-gimpo",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
 "Naver AI Tab",
 "Naver AI Briefing"
 ]
@@ -3033,14 +3079,38 @@
 "slug": "마송장례식장-gg-gimpo",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "아너스힐병원 장례식장",
+"slug": "아너스힐병원-장례식장-gg-gimpo",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "고이장례연구소",
+"slug": "고이장례연구소-gg-gimpo",
+"by": [
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "김포문수산수목장",
+"slug": "김포문수산수목장-gg-gimpo",
+"by": [
 "Naver AI Tab"
 ]
 },
 {
-"name": "네이버 예약",
-"slug": "네이버-예약-gg-gimpo",
+"name": "새늘",
+"slug": "새늘-gg-gimpo",
 "by": [
 "Naver AI Tab"
 ]
@@ -3060,7 +3130,7 @@
 "region": "gg-gunpo",
 "region_name": "군포시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -3072,7 +3142,7 @@
 "answers": 6,
 "facts": {
 "phone": 3,
-"price": 4,
+"price": 2,
 "hourly": 0,
 "law24": 0,
 "cremation": 0,
@@ -3101,16 +3171,10 @@
 "slug": "지샘병원-장례식장-gg-gunpo",
 "by": [
 "Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
 "Naver AI Tab",
 "Naver AI Briefing"
-]
-},
-{
-"name": "산본장례식장",
-"slug": "산본장례식장-gg-gunpo",
-"by": [
-"Google AI Overviews"
 ]
 },
 {
@@ -3121,24 +3185,10 @@
 ]
 },
 {
-"name": "안양메트로병원 장례식장",
-"slug": "안양메트로병원-장례식장-gg-gunpo",
+"name": "학교법인영산학원 산본장례식장",
+"slug": "학교법인영산학원-산본장례식장-gg-gunpo",
 "by": [
-"Naver AI Tab"
-]
-},
-{
-"name": "안양장례식장",
-"slug": "안양장례식장-gg-gunpo",
-"by": [
-"Naver AI Tab"
-]
-},
-{
-"name": "한림대학교 성심병원 장례식장",
-"slug": "한림대학교-성심병원-장례식장-gg-gunpo",
-"by": [
-"Gemini 3.5 Flash-Lite"
+"Naver AI Briefing"
 ]
 }
 ]
@@ -3149,7 +3199,7 @@
 "region": "gg-guri",
 "region_name": "구리시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -3161,15 +3211,15 @@
 "answers": 6,
 "facts": {
 "phone": 3,
-"price": 3,
+"price": 2,
 "hourly": 0,
 "law24": 0,
 "cremation": 0,
 "certificate": 0
 },
 "phones": [
+"024934444",
 "0315525119",
-"0315536650",
 "0315602430",
 "0315624444",
 "0315649944",
@@ -3215,13 +3265,13 @@
 "name": "구리장례식장",
 "slug": "구리장례식장-gg-guri",
 "by": [
-"Claude Haiku 5.5",
+"GPT-6 Luna",
 "Google AI Overviews"
 ]
 },
 {
-"name": "윤서병원",
-"slug": "윤서병원-gg-guri",
+"name": "녹색병원 장례식장",
+"slug": "녹색병원-장례식장-gg-guri",
 "by": [
 "Google AI Overviews"
 ]
@@ -3234,7 +3284,7 @@
 "region": "gg-gwangmyeong",
 "region_name": "광명시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -3245,7 +3295,7 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 2,
+"phone": 3,
 "price": 3,
 "hourly": 0,
 "law24": 0,
@@ -3316,7 +3366,7 @@
 "region": "gg-hanam",
 "region_name": "하남시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -3328,7 +3378,7 @@
 "answers": 6,
 "facts": {
 "phone": 4,
-"price": 3,
+"price": 4,
 "hourly": 0,
 "law24": 0,
 "cremation": 0,
@@ -3355,23 +3405,23 @@
 "slug": "강동경희대학교병원-장례식장-gg-hanam",
 "by": [
 "Claude Haiku 5.5",
-"Google AI Overviews"
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
+"Naver AI Briefing"
 ]
 },
 {
 "name": "강동성심병원 장례식장",
 "slug": "강동성심병원-장례식장-gg-hanam",
 "by": [
-"Claude Haiku 5.5",
-"Google AI Overviews"
+"Claude Haiku 5.5"
 ]
 },
 {
 "name": "보훈공단 중앙보훈병원 장례식장",
 "slug": "보훈공단-중앙보훈병원-장례식장-gg-hanam",
 "by": [
-"Claude Haiku 5.5",
-"Google AI Overviews"
+"Claude Haiku 5.5"
 ]
 },
 {
@@ -3410,7 +3460,7 @@
 "region": "gg-ilsan",
 "region_name": "고양시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -3425,16 +3475,15 @@
 "price": 2,
 "hourly": 0,
 "law24": 0,
-"cremation": 0,
+"cremation": 1,
 "certificate": 0
 },
 "phones": [
 "0319000444",
 "0319024444",
-"0319107443",
+"0319107444",
 "0319237000",
-"0319619400",
-"0319776000"
+"0319619400"
 ],
 "named": [
 {
@@ -3450,22 +3499,11 @@
 ]
 },
 {
-"name": "국민건강보험 일산병원 장례식장",
-"slug": "국민건강보험-일산병원-장례식장-gg-ilsan",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Briefing"
-]
-},
-{
 "name": "동국대학교 일산병원 장례식장",
 "slug": "동국대학교-일산병원-장례식장-gg-ilsan",
 "by": [
 "Claude Haiku 5.5",
-"GPT-6 Luna",
+"Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
 "Naver AI Tab",
 "Naver AI Briefing"
@@ -3483,21 +3521,24 @@
 ]
 },
 {
-"name": "명지병원 장례식장",
-"slug": "명지병원-장례식장-gg-ilsan",
-"by": [
-"Claude Haiku 5.5",
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
 "name": "일산복음병원 장례식장",
 "slug": "일산복음병원-장례식장-gg-ilsan",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"Naver AI Tab"
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "국민건강보험 일산병원 장례식장",
+"slug": "국민건강보험-일산병원-장례식장-gg-ilsan",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews"
 ]
 },
 {
@@ -3505,14 +3546,22 @@
 "slug": "베스트장례식장-gg-ilsan",
 "by": [
 "Claude Haiku 5.5",
+"Google AI Overviews",
 "Naver AI Briefing"
+]
+},
+{
+"name": "명지병원 장례식장",
+"slug": "명지병원-장례식장-gg-ilsan",
+"by": [
+"Claude Haiku 5.5",
+"Naver AI Tab"
 ]
 },
 {
 "name": "원당연세장례식장",
 "slug": "원당연세장례식장-gg-ilsan",
 "by": [
-"Claude Haiku 5.5",
 "Naver AI Tab"
 ]
 },
@@ -3521,20 +3570,6 @@
 "slug": "원당장례식장-gg-ilsan",
 "by": [
 "Naver AI Tab"
-]
-},
-{
-"name": "인제대학교 일산백병원",
-"slug": "인제대학교-일산백병원-종합병원-gg-ilsan",
-"by": [
-"Naver AI Briefing"
-]
-},
-{
-"name": "일산동국대병원",
-"slug": "일산동국대병원-gg-ilsan",
-"by": [
-"Naver AI Briefing"
 ]
 }
 ]
@@ -3545,7 +3580,7 @@
 "region": "gg-paju",
 "region_name": "파주시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -3556,7 +3591,7 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 2,
+"phone": 3,
 "price": 3,
 "hourly": 0,
 "law24": 0,
@@ -3573,12 +3608,13 @@
 "0319524444",
 "0319537900",
 "0319544444",
+"0319574444",
 "0319594444"
 ],
 "named": [
 {
-"name": "쉴낙원 파주운정장례식장",
-"slug": "쉴낙원-파주운정장례식장-gg-paju",
+"name": "문산장례문화원",
+"slug": "문산장례문화원-gg-paju",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
@@ -3589,14 +3625,14 @@
 ]
 },
 {
-"name": "문산장례문화원",
-"slug": "문산장례문화원-gg-paju",
+"name": "쉴낙원 파주운정장례식장",
+"slug": "쉴낙원-파주운정장례식장-gg-paju",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
 "Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
+"Naver AI Tab"
 ]
 },
 {
@@ -3607,17 +3643,6 @@
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
 "Google AI Overviews",
-"Naver AI Briefing"
-]
-},
-{
-"name": "파주보람장례식장",
-"slug": "파주보람장례식장-gg-paju",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Tab",
 "Naver AI Briefing"
 ]
 },
@@ -3637,17 +3662,18 @@
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Naver AI Tab"
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
-"name": "교하장례식장",
-"slug": "교하장례식장-gg-paju",
+"name": "파주보람장례식장",
+"slug": "파주보람장례식장-gg-paju",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"Naver AI Tab"
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
@@ -3656,15 +3682,8 @@
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
 "Naver AI Tab"
-]
-},
-{
-"name": "쉴낙원",
-"slug": "쉴낙원-gg-paju",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews"
 ]
 },
 {
@@ -3672,12 +3691,22 @@
 "slug": "예담장례식장-gg-paju",
 "by": [
 "Claude Haiku 5.5",
-"Naver AI Tab"
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
 "name": "한사랑요양병원장례식장",
 "slug": "한사랑요양병원장례식장-gg-paju",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab"
+]
+},
+{
+"name": "교하장례식장",
+"slug": "교하장례식장-gg-paju",
 "by": [
 "Claude Haiku 5.5",
 "Naver AI Tab"
@@ -3689,13 +3718,6 @@
 "by": [
 "Naver AI Tab"
 ]
-},
-{
-"name": "보건복지부 e하늘",
-"slug": "보건복지부-e하늘-gg-paju",
-"by": [
-"Naver AI Briefing"
-]
 }
 ]
 },
@@ -3705,7 +3727,7 @@
 "region": "gg-pyeongtaek",
 "region_name": "평택시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -3717,7 +3739,7 @@
 "answers": 6,
 "facts": {
 "phone": 3,
-"price": 0,
+"price": 2,
 "hourly": 0,
 "law24": 0,
 "cremation": 0,
@@ -3726,12 +3748,12 @@
 "phones": [
 "0316111144",
 "0316114488",
-"0316117600",
 "0316462000",
 "0316520404",
 "0316644444",
 "0316663400",
 "0316810444",
+"0316834440",
 "0316846444"
 ],
 "named": [
@@ -3748,15 +3770,24 @@
 ]
 },
 {
-"name": "농협연합장례식장",
-"slug": "농협연합장례식장-gg-pyeongtaek",
+"name": "중앙장례식장",
+"slug": "중앙장례식장-gg-pyeongtaek",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
 "Google AI Overviews",
-"Naver AI Tab",
 "Naver AI Briefing"
+]
+},
+{
+"name": "안중장례문화센터",
+"slug": "안중장례문화센터-gg-pyeongtaek",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
+"Naver AI Tab"
 ]
 },
 {
@@ -3766,48 +3797,16 @@
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
-"Naver AI Tab",
 "Naver AI Briefing"
 ]
 },
 {
-"name": "중앙장례식장",
-"slug": "중앙장례식장-gg-pyeongtaek",
+"name": "농협연합장례식장",
+"slug": "농협연합장례식장-gg-pyeongtaek",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
-"name": "송탄중앙병원장례식장",
-"slug": "송탄중앙병원장례식장-gg-pyeongtaek",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
-"name": "평택이편안장례문화원",
-"slug": "평택이편안장례문화원-gg-pyeongtaek",
-"by": [
-"Claude Haiku 5.5",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "서정리장례식장",
-"slug": "서정리장례식장-gg-pyeongtaek",
-"by": [
-"Claude Haiku 5.5",
-"GPT-6 Luna",
-"Naver AI Tab"
+"GPT-6 Luna"
 ]
 },
 {
@@ -3820,8 +3819,8 @@
 ]
 },
 {
-"name": "안중장례문화센터",
-"slug": "안중장례문화센터-gg-pyeongtaek",
+"name": "송탄중앙병원장례식장",
+"slug": "송탄중앙병원장례식장-gg-pyeongtaek",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
@@ -3837,10 +3836,25 @@
 ]
 },
 {
-"name": "용인 평온의 숲 장례식장",
-"slug": "용인-평온의-숲-장례식장-gg-pyeongtaek",
+"name": "서정리장례식장",
+"slug": "서정리장례식장-gg-pyeongtaek",
 "by": [
-"Google AI Overviews"
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite"
+]
+},
+{
+"name": "이편안요양병원 장례문화원",
+"slug": "이편안요양병원-장례문화원-gg-pyeongtaek",
+"by": [
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "평택이편안장례문화원",
+"slug": "평택이편안장례문화원-gg-pyeongtaek",
+"by": [
+"Naver AI Briefing"
 ]
 }
 ]
@@ -3851,7 +3865,7 @@
 "region": "gg-siheung",
 "region_name": "시흥시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -3862,21 +3876,44 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 3,
+"phone": 2,
 "price": 1,
 "hourly": 0,
 "law24": 0,
 "cremation": 1,
-"certificate": 1
+"certificate": 0
 },
 "phones": [
 "0314044444",
 "0314314444",
 "0314335444",
-"0314344114",
-"0314344466"
+"0314344114"
 ],
 "named": [
+{
+"name": "시화병원 장례식장",
+"slug": "시화병원-장례식장-gg-siheung",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "시흥누리병원장례식장",
+"slug": "시흥누리병원장례식장-gg-siheung",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
 {
 "name": "시흥장례원",
 "slug": "시흥장례원-gg-siheung",
@@ -3895,20 +3932,18 @@
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
 "Google AI Overviews",
 "Naver AI Tab"
 ]
 },
 {
-"name": "시화병원 장례식장",
-"slug": "시화병원-장례식장-gg-siheung",
+"name": "신천연합병원 장례식장",
+"slug": "신천연합병원-장례식장-gg-siheung",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
 "Google AI Overviews",
-"Naver AI Briefing"
+"Naver AI Tab"
 ]
 },
 {
@@ -3916,42 +3951,15 @@
 "slug": "시흥우리장례식장-gg-siheung",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "시흥누리병원장례식장",
-"slug": "시흥누리병원장례식장-gg-siheung",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Briefing"
+"Naver AI Tab"
 ]
 },
 {
 "name": "신천제일병원장례식장",
 "slug": "신천제일병원장례식장-gg-siheung",
 "by": [
-"GPT-6 Luna",
 "Naver AI Tab"
-]
-},
-{
-"name": "남동스카이장례식장",
-"slug": "남동스카이장례식장-gg-siheung",
-"by": [
-"Claude Haiku 5.5"
-]
-},
-{
-"name": "신천연합병원 장례식장",
-"slug": "신천연합병원-장례식장-gg-siheung",
-"by": [
-"GPT-6 Luna"
 ]
 },
 {
@@ -3965,7 +3973,7 @@
 "name": "화성 함백산추모공원",
 "slug": "화성-함백산추모공원-gg-siheung",
 "by": [
-"Naver AI Briefing"
+"Gemini 3.5 Flash-Lite"
 ]
 }
 ]
@@ -3976,7 +3984,7 @@
 "region": "gg-suwon",
 "region_name": "수원시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -3991,14 +3999,13 @@
 "price": 2,
 "hourly": 0,
 "law24": 0,
-"cremation": 1,
+"cremation": 0,
 "certificate": 0
 },
 "phones": [
+"0312186560",
 "0312196654",
 "0312282401",
-"0312318888",
-"0316409797",
 "0318880114",
 "0318880744"
 ],
@@ -4008,9 +4015,20 @@
 "slug": "경기도의료원-수원병원-장례식장-gg-suwon",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
 "Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "수원시 연화장 장례식장",
+"slug": "수원시-연화장-장례식장-gg-suwon",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
+"Naver AI Tab",
 "Naver AI Briefing"
 ]
 },
@@ -4036,13 +4054,31 @@
 ]
 },
 {
+"name": "동수원병원 장례식장",
+"slug": "동수원병원-장례식장-gg-suwon",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
+"Naver AI Tab"
+]
+},
+{
 "name": "수원덕산병원 장례식장",
 "slug": "수원덕산병원-장례식장-gg-suwon",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"Naver AI Tab",
-"Naver AI Briefing"
+"Naver AI Tab"
+]
+},
+{
+"name": "한독병원장례식장",
+"slug": "한독병원장례식장-gg-suwon",
+"by": [
+"Claude Haiku 5.5",
+"Google AI Overviews",
+"Naver AI Tab"
 ]
 },
 {
@@ -4050,35 +4086,7 @@
 "slug": "수원요양병원장례식장-gg-suwon",
 "by": [
 "Claude Haiku 5.5",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "동수원병원 장례식장",
-"slug": "동수원병원-장례식장-gg-suwon",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
 "Naver AI Tab"
-]
-},
-{
-"name": "수원시 연화장 장례식장",
-"slug": "수원시-연화장-장례식장-gg-suwon",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Briefing"
-]
-},
-{
-"name": "수원시연화장 승화원",
-"slug": "수원시연화장-승화원-gg-suwon",
-"by": [
-"Claude Haiku 5.5",
-"GPT-6 Luna"
 ]
 },
 {
@@ -4087,6 +4095,27 @@
 "by": [
 "Claude Haiku 5.5",
 "Naver AI Tab"
+]
+},
+{
+"name": "수원시연화장 승화원",
+"slug": "수원시연화장-승화원-gg-suwon",
+"by": [
+"GPT-6 Luna"
+]
+},
+{
+"name": "효민라이프",
+"slug": "효민라이프-gg-suwon",
+"by": [
+"Naver AI Tab"
+]
+},
+{
+"name": "효원장례문화센터",
+"slug": "효원장례문화센터-gg-suwon",
+"by": [
+"Naver AI Briefing"
 ]
 }
 ]
@@ -4097,7 +4126,7 @@
 "region": "gg-uijeongbu",
 "region_name": "의정부시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -4109,7 +4138,7 @@
 "answers": 6,
 "facts": {
 "phone": 3,
-"price": 2,
+"price": 3,
 "hourly": 1,
 "law24": 0,
 "cremation": 0,
@@ -4119,11 +4148,10 @@
 "0318203468",
 "0318285444",
 "0318404444",
-"0318444442",
 "0318474444",
 "0318484545",
 "0318514444",
-"0319511000",
+"0318714444",
 "0319517444"
 ],
 "named": [
@@ -4145,7 +4173,27 @@
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "의정부을지대학교병원 장례식장",
+"slug": "의정부을지대학교병원-장례식장-gg-uijeongbu",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab"
+]
+},
+{
+"name": "의정부시민장례식장",
+"slug": "의정부시민장례식장-gg-uijeongbu",
+"by": [
+"Claude Haiku 5.5",
 "Google AI Overviews",
 "Naver AI Tab",
 "Naver AI Briefing"
@@ -4162,12 +4210,30 @@
 ]
 },
 {
-"name": "의정부을지대학교병원 장례식장",
-"slug": "의정부을지대학교병원-장례식장-gg-uijeongbu",
+"name": "의정부장례식장",
+"slug": "의정부장례식장-gg-uijeongbu",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "의정부백병원 장례식장",
+"slug": "의정부백병원-장례식장-gg-uijeongbu",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab"
+]
+},
+{
+"name": "추병원장례식장",
+"slug": "추병원장례식장-gg-uijeongbu",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
 "Naver AI Tab"
 ]
 },
@@ -4180,48 +4246,10 @@
 ]
 },
 {
-"name": "의정부시민장례식장",
-"slug": "의정부시민장례식장-gg-uijeongbu",
-"by": [
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "의정부장례식장",
-"slug": "의정부장례식장-gg-uijeongbu",
-"by": [
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
 "name": "중앙병원장례식장",
 "slug": "중앙병원장례식장-gg-uijeongbu",
 "by": [
 "Claude Haiku 5.5",
-"Google AI Overviews"
-]
-},
-{
-"name": "추병원장례식장",
-"slug": "추병원장례식장-gg-uijeongbu",
-"by": [
-"Claude Haiku 5.5",
-"Naver AI Tab"
-]
-},
-{
-"name": "의정부백병원 장례식장",
-"slug": "의정부백병원-장례식장-gg-uijeongbu",
-"by": [
-"Naver AI Tab"
-]
-},
-{
-"name": "의정부을지대학교병원",
-"slug": "의정부을지대학교병원-gg-uijeongbu",
-"by": [
 "Google AI Overviews"
 ]
 },
@@ -4233,8 +4261,8 @@
 ]
 },
 {
-"name": "자미원스카이",
-"slug": "자미원스카이-gg-uijeongbu",
+"name": "자미원스카이장례식장 (의정부)",
+"slug": "자미원스카이장례식장-의정부-gg-uijeongbu",
 "by": [
 "Claude Haiku 5.5"
 ]
@@ -4261,7 +4289,7 @@
 "region": "gg-yongin",
 "region_name": "용인시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -4272,15 +4300,14 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 3,
-"price": 3,
+"phone": 2,
+"price": 2,
 "hourly": 0,
 "law24": 0,
-"cremation": 1,
+"cremation": 0,
 "certificate": 0
 },
 "phones": [
-"0312764001",
 "0313295959",
 "0316721009",
 "0316787600"
@@ -4306,64 +4333,19 @@
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
 "Google AI Overviews",
+"Naver AI Tab",
 "Naver AI Briefing"
 ]
 },
 {
-"name": "다보스병원 장례문화센터",
-"slug": "다보스병원-장례문화센터-gg-yongin",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
-"name": "보정장례식장",
-"slug": "보정장례식장-gg-yongin",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
-"name": "연세대학교 용인장례식장",
-"slug": "연세대학교-용인장례식장-gg-yongin",
+"name": "용인세브란스장례식장",
+"slug": "용인세브란스장례식장-gg-yongin",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
-"Google AI Overviews"
-]
-},
-{
-"name": "신갈기흥장례식장",
-"slug": "신갈기흥장례식장-gg-yongin",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Naver AI Tab"
-]
-},
-{
-"name": "용인서울병원장례문화센터",
-"slug": "용인서울병원장례문화센터-gg-yongin",
-"by": [
-"Claude Haiku 5.5",
 "Google AI Overviews",
 "Naver AI Tab"
-]
-},
-{
-"name": "용인시민장례문화원",
-"slug": "용인시민장례문화원-gg-yongin",
-"by": [
-"Claude Haiku 5.5",
-"Naver AI Tab",
-"Naver AI Briefing"
 ]
 },
 {
@@ -4372,12 +4354,55 @@
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
+"Naver AI Tab"
+]
+},
+{
+"name": "다보스병원 장례문화센터",
+"slug": "다보스병원-장례문화센터-gg-yongin",
+"by": [
+"Claude Haiku 5.5",
+"Naver AI Tab",
 "Naver AI Briefing"
 ]
 },
 {
-"name": "분당서울대학교병원 장례식장",
-"slug": "분당서울대학교병원-장례식장-gg-yongin",
+"name": "신갈기흥장례식장",
+"slug": "신갈기흥장례식장-gg-yongin",
+"by": [
+"Claude Haiku 5.5",
+"Google AI Overviews",
+"Naver AI Tab"
+]
+},
+{
+"name": "보정장례식장",
+"slug": "보정장례식장-gg-yongin",
+"by": [
+"Google AI Overviews",
+"Naver AI Tab"
+]
+},
+{
+"name": "용인서울병원장례문화센터",
+"slug": "용인서울병원장례문화센터-gg-yongin",
+"by": [
+"Claude Haiku 5.5",
+"Naver AI Tab"
+]
+},
+{
+"name": "용인시민장례문화원",
+"slug": "용인시민장례문화원-gg-yongin",
+"by": [
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "용인공원 아너스톤",
+"slug": "용인공원-아너스톤-gg-yongin",
 "by": [
 "Naver AI Briefing"
 ]
@@ -4386,7 +4411,28 @@
 "name": "용인사랑의병원장례식장",
 "slug": "용인사랑의병원장례식장-gg-yongin",
 "by": [
-"Claude Haiku 5.5"
+"Google AI Overviews"
+]
+},
+{
+"name": "용인장례식장",
+"slug": "용인장례식장-gg-yongin",
+"by": [
+"Naver AI Tab"
+]
+},
+{
+"name": "용인추모원 자연장지",
+"slug": "용인추모원-자연장지-gg-yongin",
+"by": [
+"Naver AI Briefing"
+]
+},
+{
+"name": "프리드라이프",
+"slug": "프리드라이프-gg-yongin",
+"by": [
+"Google AI Overviews"
 ]
 }
 ]
@@ -4397,7 +4443,7 @@
 "region": "gimhae",
 "region_name": "김해시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -4408,20 +4454,31 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 2,
-"price": 3,
-"hourly": 1,
+"phone": 1,
+"price": 2,
+"hourly": 0,
 "law24": 0,
 "cremation": 0,
 "certificate": 0
 },
 "phones": [
 "0553300400",
-"0553310036",
 "0553314444",
 "0559004000"
 ],
 "named": [
+{
+"name": "조은금강병원장례식장",
+"slug": "조은금강병원장례식장-gimhae",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
 {
 "name": "교원예움 김해장례식장",
 "slug": "교원예움-김해장례식장-gimhae",
@@ -4445,23 +4502,22 @@
 ]
 },
 {
-"name": "조은금강병원장례식장",
-"slug": "조은금강병원장례식장-gimhae",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
 "name": "김해복음병원장례식장",
 "slug": "김해복음병원장례식장-gimhae",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
 "Naver AI Tab"
+]
+},
+{
+"name": "갑을장유병원장례식장",
+"slug": "갑을장유병원장례식장-gimhae",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews"
 ]
 },
 {
@@ -4473,38 +4529,34 @@
 ]
 },
 {
-"name": "갑을장유병원장례식장",
-"slug": "갑을장유병원장례식장-gimhae",
-"by": [
-"Gemini 3.5 Flash-Lite"
-]
-},
-{
 "name": "김해추모의공원",
 "slug": "김해추모의공원-gimhae",
 "by": [
+"Google AI Overviews",
 "Naver AI Briefing"
-]
-},
-{
-"name": "김해한솔병원 장례식장",
-"slug": "김해한솔병원-장례식장-gimhae",
-"by": [
-"Google AI Overviews"
-]
-},
-{
-"name": "낙원라이프",
-"slug": "낙원라이프-gimhae",
-"by": [
-"Naver AI Tab"
 ]
 },
 {
 "name": "녹십자요양병원장례식장",
 "slug": "녹십자요양병원장례식장-gimhae",
 "by": [
+"Claude Haiku 5.5",
 "Naver AI Tab"
+]
+},
+{
+"name": "진영전문장례식장",
+"slug": "진영전문장례식장-gimhae",
+"by": [
+"Claude Haiku 5.5",
+"Naver AI Tab"
+]
+},
+{
+"name": "김해한솔병원 장례식장",
+"slug": "김해한솔병원-장례식장-gimhae",
+"by": [
+"Claude Haiku 5.5"
 ]
 },
 {
@@ -4515,10 +4567,24 @@
 ]
 },
 {
-"name": "진영전문장례식장",
-"slug": "진영전문장례식장-gimhae",
+"name": "장유누가병원 장례식장",
+"slug": "장유누가병원-장례식장-gimhae",
+"by": [
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "포포즈 반려동물장례식장 김해점",
+"slug": "포포즈-반려동물장례식장-김해점-gimhae",
 "by": [
 "Naver AI Tab"
+]
+},
+{
+"name": "하늘재전문장례식장",
+"slug": "하늘재전문장례식장-gimhae",
+"by": [
+"Claude Haiku 5.5"
 ]
 }
 ]
@@ -4529,7 +4595,7 @@
 "region": "gumi",
 "region_name": "구미시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -4540,24 +4606,33 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 3,
-"price": 3,
+"phone": 1,
+"price": 2,
 "hourly": 0,
 "law24": 0,
-"cremation": 0,
+"cremation": 1,
 "certificate": 0
 },
 "phones": [
-"0544422323",
-"0544435445",
-"0544509984",
+"0544425555",
 "0544644444",
 "0544789650"
 ],
 "named": [
 {
-"name": "구미가톨릭요양병원 장례식장",
-"slug": "구미가톨릭요양병원-장례식장-gumi",
+"name": "구미강동병원 장례식장 (이래인장례식장)",
+"slug": "구미강동병원-장례식장-이래인장례식장-gumi",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Briefing"
+]
+},
+{
+"name": "구미장례식장해원",
+"slug": "구미장례식장해원-gumi",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
@@ -4567,11 +4642,21 @@
 ]
 },
 {
-"name": "차병원 장례식장",
-"slug": "차병원-장례식장-gumi",
+"name": "순천향대학교 부속 구미병원 장례식장",
+"slug": "순천향대학교-부속-구미병원-장례식장-gumi",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab"
+]
+},
+{
+"name": "아성병원 장례식장",
+"slug": "아성병원-장례식장-gumi",
+"by": [
+"Claude Haiku 5.5",
 "GPT-6 Luna",
 "Google AI Overviews",
 "Naver AI Tab"
@@ -4583,79 +4668,16 @@
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "구미강동병원 장례식장 (이래인장례식장)",
-"slug": "구미강동병원-장례식장-이래인장례식장-gumi",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Naver AI Briefing"
-]
-},
-{
-"name": "구미장례식장해원",
-"slug": "구미장례식장해원-gumi",
-"by": [
-"Claude Haiku 5.5",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "소랑의료재단 구미제일요양병원 장례식장",
-"slug": "소랑의료재단-구미제일요양병원-장례식장-gumi",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Briefing"
-]
-},
-{
-"name": "순천향대학교 부속 구미병원 장례식장",
-"slug": "순천향대학교-부속-구미병원-장례식장-gumi",
-"by": [
-"Claude Haiku 5.5",
-"GPT-6 Luna",
-"Google AI Overviews"
-]
-},
-{
-"name": "구미시추모공원",
-"slug": "구미시추모공원-gumi",
-"by": [
-"Google AI Overviews",
-"Naver AI Briefing"
-]
-},
-{
-"name": "구미천사요양병원 장례식장",
-"slug": "구미천사요양병원-장례식장-gumi",
-"by": [
-"Gemini 3.5 Flash-Lite",
 "Naver AI Tab"
 ]
 },
 {
-"name": "구미푸른요양병원장례식장",
-"slug": "구미푸른요양병원장례식장-gumi",
+"name": "구미가톨릭요양병원 장례식장",
+"slug": "구미가톨릭요양병원-장례식장-gumi",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite"
-]
-},
-{
-"name": "남구미요양병원장례식장",
-"slug": "남구미요양병원장례식장-gumi",
-"by": [
-"Claude Haiku 5.5",
-"Naver AI Tab"
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
@@ -4663,6 +4685,7 @@
 "slug": "선산국화원-전문장례식장-gumi",
 "by": [
 "Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
 "Naver AI Tab"
 ]
 },
@@ -4671,15 +4694,32 @@
 "slug": "선산전문장례식장-gumi",
 "by": [
 "Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
 "Naver AI Tab"
 ]
 },
 {
-"name": "아성병원장례식장",
-"slug": "아성병원장례식장-gumi",
+"name": "소랑의료재단 구미제일요양병원 장례식장",
+"slug": "소랑의료재단-구미제일요양병원-장례식장-gumi",
 "by": [
-"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "CHA의과학대학교 구미차병원 장례식장",
+"slug": "cha의과학대학교-구미차병원-장례식장-gumi",
+"by": [
+"Gemini 3.5 Flash-Lite",
 "Naver AI Tab"
+]
+},
+{
+"name": "e하늘 장사정보시스템",
+"slug": "e하늘-장사정보시스템-gumi",
+"by": [
+"Naver AI Briefing"
 ]
 },
 {
@@ -4687,6 +4727,48 @@
 "slug": "구미숲장례식장-gumi",
 "by": [
 "Naver AI Briefing"
+]
+},
+{
+"name": "구미시추모공원",
+"slug": "구미시추모공원-gumi",
+"by": [
+"Naver AI Briefing"
+]
+},
+{
+"name": "구미차병원 장례식장",
+"slug": "구미차병원-장례식장-gumi",
+"by": [
+"Google AI Overviews"
+]
+},
+{
+"name": "구미푸른요양병원장례식장",
+"slug": "구미푸른요양병원장례식장-gumi",
+"by": [
+"Naver AI Briefing"
+]
+},
+{
+"name": "남구미요양병원",
+"slug": "남구미요양병원-gumi",
+"by": [
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "남구미요양병원장례식장",
+"slug": "남구미요양병원장례식장-gumi",
+"by": [
+"Naver AI Tab"
+]
+},
+{
+"name": "차병원 장례식장",
+"slug": "차병원-장례식장-gumi",
+"by": [
+"Claude Haiku 5.5"
 ]
 }
 ]
@@ -4697,7 +4779,7 @@
 "region": "iksan",
 "region_name": "익산시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -4709,7 +4791,7 @@
 "answers": 6,
 "facts": {
 "phone": 2,
-"price": 2,
+"price": 3,
 "hourly": 0,
 "law24": 0,
 "cremation": 0,
@@ -4717,13 +4799,24 @@
 },
 "phones": [
 "0638338080",
-"0638434444",
 "0638519444",
-"0638591115",
+"0638539889",
 "0638624444",
 "15773773"
 ],
 "named": [
+{
+"name": "모현장례문화원",
+"slug": "모현장례문화원-iksan",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
 {
 "name": "원광대학교병원 장례문화원",
 "slug": "원광대학교병원-장례문화원-iksan",
@@ -4732,6 +4825,7 @@
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
 "Google AI Overviews",
+"Naver AI Tab",
 "Naver AI Briefing"
 ]
 },
@@ -4741,9 +4835,8 @@
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
 "Google AI Overviews",
-"Naver AI Tab"
+"Naver AI Briefing"
 ]
 },
 {
@@ -4753,38 +4846,7 @@
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
-"Naver AI Tab",
 "Naver AI Briefing"
-]
-},
-{
-"name": "모현장례문화원",
-"slug": "모현장례문화원-iksan",
-"by": [
-"Claude Haiku 5.5",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "실로암사랑요양병원장례식장",
-"slug": "실로암사랑요양병원장례식장-iksan",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
-"name": "우석장례식장",
-"slug": "우석장례식장-iksan",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Tab"
 ]
 },
 {
@@ -4797,6 +4859,15 @@
 ]
 },
 {
+"name": "우석장례식장",
+"slug": "우석장례식장-iksan",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews"
+]
+},
+{
 "name": "한솔장례식장",
 "slug": "한솔장례식장-iksan",
 "by": [
@@ -4806,11 +4877,10 @@
 ]
 },
 {
-"name": "함열백제장례예식장",
-"slug": "함열백제장례예식장-iksan",
+"name": "실로암사랑요양병원장례식장",
+"slug": "실로암사랑요양병원장례식장-iksan",
 "by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
 "Naver AI Tab"
 ]
 },
@@ -4819,30 +4889,21 @@
 "slug": "함열장례식장-iksan",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Naver AI Tab"
+"Gemini 3.5 Flash-Lite"
 ]
 },
 {
 "name": "백제장례예식장",
 "slug": "백제장례예식장-iksan",
 "by": [
-"Google AI Overviews",
 "Naver AI Briefing"
 ]
 },
 {
-"name": "우석병원 장례예식장",
-"slug": "우석병원-장례예식장-iksan",
+"name": "함열백제장례예식장",
+"slug": "함열백제장례예식장-iksan",
 "by": [
-"Naver AI Tab"
-]
-},
-{
-"name": "익산하늘공원정수원",
-"slug": "익산하늘공원정수원-iksan",
-"by": [
-"Naver AI Briefing"
+"Gemini 3.5 Flash-Lite"
 ]
 }
 ]
@@ -4853,7 +4914,7 @@
 "region": "incheon-bupyeong",
 "region_name": "부평구",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -4865,10 +4926,10 @@
 "answers": 6,
 "facts": {
 "phone": 2,
-"price": 2,
+"price": 3,
 "hourly": 0,
 "law24": 0,
-"cremation": 0,
+"cremation": 1,
 "certificate": 0
 },
 "phones": [
@@ -4914,32 +4975,32 @@
 ]
 },
 {
-"name": "쉴낙원 인천장례식장",
-"slug": "쉴낙원-인천장례식장-incheon-bupyeong",
-"by": [
-"Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
 "name": "인천가족공원",
 "slug": "인천가족공원-incheon-bupyeong",
 "by": [
+"Gemini 3.5 Flash-Lite",
 "Naver AI Briefing"
 ]
 },
 {
-"name": "인천가족공원 평온당",
-"slug": "인천가족공원-평온당-incheon-bupyeong",
+"name": "쉴낙원 인천장례식장",
+"slug": "쉴낙원-인천장례식장-incheon-bupyeong",
 "by": [
-"Google AI Overviews"
+"Naver AI Tab"
 ]
 },
 {
-"name": "청기와장례식장 계양점",
-"slug": "청기와장례식장-계양점-incheon-bupyeong",
+"name": "인천세종병원 장례식장",
+"slug": "인천세종병원-장례식장-incheon-bupyeong",
 "by": [
 "Naver AI Tab"
+]
+},
+{
+"name": "포포즈 김포점",
+"slug": "포포즈-김포점-incheon-bupyeong",
+"by": [
+"Claude Haiku 5.5"
 ]
 }
 ]
@@ -4950,7 +5011,7 @@
 "region": "jeonju",
 "region_name": "전주시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -4962,7 +5023,7 @@
 "answers": 6,
 "facts": {
 "phone": 2,
-"price": 2,
+"price": 3,
 "hourly": 0,
 "law24": 0,
 "cremation": 0,
@@ -4973,20 +5034,10 @@
 "0632284441",
 "0632294444",
 "0632501443",
-"0632504444"
+"0632754444",
+"0632851009"
 ],
 "named": [
-{
-"name": "삼성장례문화원",
-"slug": "삼성장례문화원-jeonju",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
 {
 "name": "전북대학교병원 장례식장",
 "slug": "전북대학교병원-장례식장-jeonju",
@@ -4994,35 +5045,6 @@
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
 "Google AI Overviews",
-"Naver AI Tab"
-]
-},
-{
-"name": "전주시민장례문화원",
-"slug": "전주시민장례문화원-jeonju",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "효자장례타운",
-"slug": "효자장례타운-jeonju",
-"by": [
-"Claude Haiku 5.5",
-"GPT-6 Luna",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "대송장례식장",
-"slug": "대송장례식장-jeonju",
-"by": [
-"Claude Haiku 5.5",
-"Naver AI Tab",
 "Naver AI Briefing"
 ]
 },
@@ -5031,14 +5053,16 @@
 "slug": "효사랑장례문화원-jeonju",
 "by": [
 "Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Naver AI Tab"
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
 "name": "뉴타운장례식장",
 "slug": "뉴타운장례식장-jeonju",
 "by": [
+"Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
 "Naver AI Tab"
 ]
@@ -5048,7 +5072,43 @@
 "slug": "대한장례식장-jeonju",
 "by": [
 "Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
 "Naver AI Tab"
+]
+},
+{
+"name": "삼성장례문화원",
+"slug": "삼성장례문화원-jeonju",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab"
+]
+},
+{
+"name": "예수병원 장례식장",
+"slug": "예수병원-장례식장-jeonju",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna"
+]
+},
+{
+"name": "전주시민장례문화원",
+"slug": "전주시민장례문화원-jeonju",
+"by": [
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "대송장례식장",
+"slug": "대송장례식장-jeonju",
+"by": [
+"Claude Haiku 5.5",
+"Naver AI Briefing"
 ]
 },
 {
@@ -5060,23 +5120,45 @@
 ]
 },
 {
-"name": "예수병원 장례식장",
-"slug": "예수병원-장례식장-jeonju",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite"
-]
-},
-{
-"name": "온고을장례식장",
-"slug": "온고을장례식장-jeonju",
-"by": [
-"Google AI Overviews"
-]
-},
-{
 "name": "현대장례식장",
 "slug": "현대장례식장-jeonju",
+"by": [
+"Claude Haiku 5.5",
+"Naver AI Tab"
+]
+},
+{
+"name": "효자장례타운",
+"slug": "효자장례타운-jeonju",
+"by": [
+"GPT-6 Luna",
+"Naver AI Tab"
+]
+},
+{
+"name": "금성장례식장",
+"slug": "금성장례식장-jeonju",
+"by": [
+"Naver AI Tab"
+]
+},
+{
+"name": "전주고려병원장례식장",
+"slug": "전주고려병원장례식장-jeonju",
+"by": [
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "전주병원장례식장",
+"slug": "전주병원장례식장-jeonju",
+"by": [
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "전주효자장례타운",
+"slug": "전주효자장례타운-jeonju",
 "by": [
 "Claude Haiku 5.5"
 ]
@@ -5096,7 +5178,7 @@
 "region": "jinju",
 "region_name": "진주시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -5112,17 +5194,14 @@
 "hourly": 0,
 "law24": 0,
 "cremation": 1,
-"certificate": 0
+"certificate": 1
 },
 "phones": [
-"0557458000",
-"0557501329",
 "0557507100",
 "0557508448",
-"0557560300",
 "0557569009",
 "0557594141",
-"0557614442"
+"0557624444"
 ],
 "named": [
 {
@@ -5132,18 +5211,7 @@
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
-"Google AI Overviews",
 "Naver AI Briefing"
-]
-},
-{
-"name": "한빛장례식장",
-"slug": "한빛장례식장-jinju",
-"by": [
-"Claude Haiku 5.5",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab"
 ]
 },
 {
@@ -5166,10 +5234,19 @@
 ]
 },
 {
+"name": "제일병원장례식장",
+"slug": "제일병원장례식장-jinju",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews"
+]
+},
+{
 "name": "진주시민장례식장",
 "slug": "진주시민장례식장-jinju",
 "by": [
-"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
 "Google AI Overviews",
 "Naver AI Tab"
 ]
@@ -5184,44 +5261,28 @@
 ]
 },
 {
-"name": "진주중앙장례식장",
-"slug": "진주중앙장례식장-jinju",
+"name": "진주중앙병원장례식장",
+"slug": "진주중앙병원장례식장-jinju",
 "by": [
+"Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Naver AI Briefing"
+"Google AI Overviews"
 ]
 },
 {
 "name": "엠마우스요양병원 장례식장",
 "slug": "엠마우스요양병원-장례식장-jinju",
 "by": [
-"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
 "Naver AI Tab"
 ]
 },
 {
-"name": "제일병원장례식장",
-"slug": "제일병원장례식장-jinju",
+"name": "한빛장례식장",
+"slug": "한빛장례식장-jinju",
 "by": [
-"Claude Haiku 5.5",
-"Google AI Overviews"
-]
-},
-{
-"name": "진주시안락공원",
-"slug": "진주시안락공원-jinju",
-"by": [
-"Google AI Overviews",
-"Naver AI Briefing"
-]
-},
-{
-"name": "진주중앙병원장례식장",
-"slug": "진주중앙병원장례식장-jinju",
-"by": [
-"Claude Haiku 5.5",
-"Google AI Overviews"
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab"
 ]
 },
 {
@@ -5232,10 +5293,10 @@
 ]
 },
 {
-"name": "문산장례식장",
-"slug": "문산장례식장-jinju",
+"name": "진주시안락공원",
+"slug": "진주시안락공원-jinju",
 "by": [
-"Claude Haiku 5.5"
+"Naver AI Briefing"
 ]
 },
 {
@@ -5243,6 +5304,13 @@
 "slug": "진주중앙요양병원장례식장-jinju",
 "by": [
 "Naver AI Tab"
+]
+},
+{
+"name": "진주중앙장례식장",
+"slug": "진주중앙장례식장-jinju",
+"by": [
+"Naver AI Briefing"
 ]
 }
 ]
@@ -5253,7 +5321,7 @@
 "region": "mokpo",
 "region_name": "목포시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -5264,39 +5332,32 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 2,
-"price": 4,
+"phone": 3,
+"price": 3,
 "hourly": 0,
 "law24": 0,
 "cremation": 0,
 "certificate": 0
 },
 "phones": [
+"0612422222",
 "0612424400",
 "0612427000",
-"0612442266",
-"0612464444",
-"0612606444",
+"0612606344",
 "0612626666",
-"0612879444"
+"0612705440",
+"0612734444",
+"0612744441",
+"0612807144",
+"0612834444"
 ],
 "named": [
 {
-"name": "목포시의료원 장례식장",
-"slug": "목포시의료원-장례식장-mokpo",
+"name": "목포기독병원 장례식장",
+"slug": "목포기독병원-장례식장-mokpo",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Briefing"
-]
-},
-{
-"name": "목포장례식장",
-"slug": "목포장례식장-mokpo",
-"by": [
-"Claude Haiku 5.5",
 "Google AI Overviews",
 "Naver AI Tab"
 ]
@@ -5304,6 +5365,35 @@
 {
 "name": "목포중앙병원 장례식장",
 "slug": "목포중앙병원-장례식장-mokpo",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
+"Naver AI Tab"
+]
+},
+{
+"name": "효사랑장례식장",
+"slug": "효사랑장례식장-mokpo",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Naver AI Tab"
+]
+},
+{
+"name": "목포시의료원 장례식장",
+"slug": "목포시의료원-장례식장-mokpo",
+"by": [
+"Claude Haiku 5.5",
+"GPT-6 Luna",
+"Naver AI Briefing"
+]
+},
+{
+"name": "목포장례식장",
+"slug": "목포장례식장-mokpo",
 "by": [
 "Claude Haiku 5.5",
 "Google AI Overviews",
@@ -5320,44 +5410,44 @@
 ]
 },
 {
-"name": "서해안장례식장",
-"slug": "서해안장례식장-mokpo",
+"name": "목포한국병원 장례식장",
+"slug": "목포한국병원-장례식장-mokpo",
 "by": [
-"GPT-6 Luna",
-"Naver AI Tab",
-"Naver AI Briefing"
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews"
 ]
 },
 {
 "name": "목포금호장례식장",
 "slug": "목포금호장례식장-mokpo",
 "by": [
-"Gemini 3.5 Flash-Lite",
-"Naver AI Tab"
+"Claude Haiku 5.5",
+"Naver AI Briefing"
 ]
 },
 {
-"name": "목포기독병원 장례식장",
-"slug": "목포기독병원-장례식장-mokpo",
+"name": "목포봉황장례문화원",
+"slug": "목포봉황장례문화원-mokpo",
 "by": [
 "Gemini 3.5 Flash-Lite",
-"Naver AI Tab"
-]
-},
-{
-"name": "목포성심장례문화원",
-"slug": "목포성심장례문화원-mokpo",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"Naver AI Tab"
+"GPT-6 Luna"
 ]
 },
 {
 "name": "목포참사랑장례식장",
 "slug": "목포참사랑장례식장-mokpo",
 "by": [
-"Gemini 3.5 Flash-Lite",
-"Naver AI Tab"
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "삼목장례식장 (목포)",
+"slug": "삼목장례식장-목포-mokpo",
+"by": [
+"Google AI Overviews",
+"Naver AI Briefing"
 ]
 },
 {
@@ -5365,23 +5455,7 @@
 "slug": "삼성장례식장-mokpo",
 "by": [
 "Claude Haiku 5.5",
-"Naver AI Tab"
-]
-},
-{
-"name": "정다운장례식장",
-"slug": "정다운장례식장-mokpo",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna"
-]
-},
-{
-"name": "효사랑장례식장",
-"slug": "효사랑장례식장-mokpo",
-"by": [
-"Claude Haiku 5.5",
-"Naver AI Tab"
+"Naver AI Briefing"
 ]
 },
 {
@@ -5392,17 +5466,24 @@
 ]
 },
 {
-"name": "목포봉황장례문화원",
-"slug": "목포봉황장례문화원-mokpo",
+"name": "목포서해안장례식장",
+"slug": "목포서해안장례식장-mokpo",
 "by": [
 "Gemini 3.5 Flash-Lite"
 ]
 },
 {
-"name": "목포한국병원 장례식장",
-"slug": "목포한국병원-장례식장-mokpo",
+"name": "목포성심요양병원장례식장",
+"slug": "목포성심요양병원장례식장-mokpo",
 "by": [
-"Google AI Overviews"
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "목포추모관 휴",
+"slug": "목포추모관-휴-mokpo",
+"by": [
+"Naver AI Briefing"
 ]
 },
 {
@@ -5418,6 +5499,20 @@
 "by": [
 "Naver AI Tab"
 ]
+},
+{
+"name": "서해안장례식장",
+"slug": "서해안장례식장-mokpo",
+"by": [
+"Naver AI Tab"
+]
+},
+{
+"name": "전남중앙병원 장례식장",
+"slug": "전남중앙병원-장례식장-mokpo",
+"by": [
+"Google AI Overviews"
+]
 }
 ]
 },
@@ -5427,7 +5522,7 @@
 "region": "pohang",
 "region_name": "포항시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -5438,33 +5533,19 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 3,
-"price": 1,
-"hourly": 1,
+"phone": 1,
+"price": 3,
+"hourly": 0,
 "law24": 0,
 "cremation": 0,
 "certificate": 0
 },
 "phones": [
 "0542450444",
-"0542470551",
-"0542534444",
 "0542724444",
 "0542919000"
 ],
 "named": [
-{
-"name": "포항시민장례식장",
-"slug": "포항시민장례식장-pohang",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
 {
 "name": "교원예움 포항국화원장례식장",
 "slug": "교원예움-포항국화원장례식장-pohang",
@@ -5474,6 +5555,28 @@
 "GPT-6 Luna",
 "Google AI Overviews",
 "Naver AI Tab"
+]
+},
+{
+"name": "천상포항장례식장",
+"slug": "천상포항장례식장-pohang",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab"
+]
+},
+{
+"name": "포항시민장례식장",
+"slug": "포항시민장례식장-pohang",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
@@ -5488,23 +5591,13 @@
 ]
 },
 {
-"name": "천상포항장례식장",
-"slug": "천상포항장례식장-pohang",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Briefing"
-]
-},
-{
 "name": "포항성모병원 장례식장",
 "slug": "포항성모병원-장례식장-pohang",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"Naver AI Tab",
-"Naver AI Briefing"
+"Google AI Overviews",
+"Naver AI Tab"
 ]
 },
 {
@@ -5523,14 +5616,6 @@
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "Google AI Overviews"
-]
-},
-{
-"name": "흥해경희요양병원장례식장",
-"slug": "흥해경희요양병원장례식장-pohang",
-"by": [
-"Claude Haiku 5.5",
-"Naver AI Tab"
 ]
 },
 {
@@ -5555,7 +5640,91 @@
 "region": "seoul-eunpyeong",
 "region_name": "은평구",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
+"surfaces": [
+"Claude Haiku 5.5",
+"GPT-6 Luna",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
+"Naver AI Briefing",
+"Naver AI Tab"
+],
+"answers": 6,
+"facts": {
+"phone": 2,
+"price": 3,
+"hourly": 0,
+"law24": 0,
+"cremation": 0,
+"certificate": 0
+},
+"phones": [
+"0220304441",
+"0220304444",
+"023514444",
+"023524445",
+"023894444"
+],
+"named": [
+{
+"name": "서울은평성모장례식장",
+"slug": "서울은평성모장례식장-seoul-eunpyeong",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "은평요양병원장례식장",
+"slug": "은평요양병원장례식장-seoul-eunpyeong",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "청구성심병원장례식장",
+"slug": "청구성심병원장례식장-seoul-eunpyeong",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "서울적십자병원장례식장",
+"slug": "서울적십자병원장례식장-seoul-eunpyeong",
+"by": [
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "신촌세브란스병원장례식장",
+"slug": "신촌세브란스병원장례식장-seoul-eunpyeong",
+"by": [
+"Claude Haiku 5.5"
+]
+}
+]
+},
+{
+"slug": "services-care-funeral--seoul-gangseo",
+"text": "강서 장례식장 추천해 줘",
+"region": "seoul-gangseo",
+"region_name": "강서구",
+"level": "sigungu",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -5574,104 +5743,11 @@
 "certificate": 0
 },
 "phones": [
-"0220304441",
-"0220304444",
-"023514444",
-"023524445",
-"023525524"
-],
-"named": [
-{
-"name": "은평요양병원장례식장",
-"slug": "은평요양병원장례식장-seoul-eunpyeong",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "서울은평성모장례식장",
-"slug": "서울은평성모장례식장-seoul-eunpyeong",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "청구성심병원장례식장",
-"slug": "청구성심병원장례식장-seoul-eunpyeong",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "가톨릭대학교 은평성모병원 장례식장",
-"slug": "가톨릭대학교-은평성모병원-장례식장-seoul-eunpyeong",
-"by": [
-"GPT-6 Luna"
-]
-},
-{
-"name": "대신연합상조",
-"slug": "대신연합상조-seoul-eunpyeong",
-"by": [
-"Naver AI Tab"
-]
-},
-{
-"name": "은평성모의원장례식장",
-"slug": "은평성모의원장례식장-seoul-eunpyeong",
-"by": [
-"Google AI Overviews"
-]
-},
-{
-"name": "은평장례식장",
-"slug": "은평장례식장-seoul-eunpyeong",
-"by": [
-"Google AI Overviews"
-]
-}
-]
-},
-{
-"slug": "services-care-funeral--seoul-gangseo",
-"text": "강서 장례식장 추천해 줘",
-"region": "seoul-gangseo",
-"region_name": "강서구",
-"level": "sigungu",
-"week": "2026-12-20",
-"surfaces": [
-"Claude Haiku 5.5",
-"GPT-6 Luna",
-"Gemini 3.5 Flash-Lite",
-"Google AI Overviews",
-"Naver AI Briefing",
-"Naver AI Tab"
-],
-"answers": 6,
-"facts": {
-"phone": 1,
-"price": 2,
-"hourly": 0,
-"law24": 0,
-"cremation": 0,
-"certificate": 0
-},
-"phones": [
+"0226614444",
+"0226646668",
 "0226914414",
-"0269864440"
+"0269864440",
+"15227000"
 ],
 "named": [
 {
@@ -5702,40 +5778,26 @@
 "slug": "강서장례식장-seoul-gangseo",
 "by": [
 "Claude Haiku 5.5",
-"GPT-6 Luna",
+"Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
 "Naver AI Tab",
 "Naver AI Briefing"
 ]
 },
 {
-"name": "교원예움 서서울장례식장",
-"slug": "교원예움-서서울장례식장-seoul-gangseo",
+"name": "강서중앙장례식장",
+"slug": "강서중앙장례식장-seoul-gangseo",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite"
+"GPT-6 Luna",
+"Google AI Overviews"
 ]
 },
 {
 "name": "이대목동병원장례식장",
 "slug": "이대목동병원장례식장-seoul-gangseo",
 "by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite"
-]
-},
-{
-"name": "강서구장례식장",
-"slug": "강서구장례식장-seoul-gangseo",
-"by": [
-"Naver AI Tab"
-]
-},
-{
-"name": "강서중앙장례식장",
-"slug": "강서중앙장례식장-seoul-gangseo",
-"by": [
-"Claude Haiku 5.5"
+"Google AI Overviews"
 ]
 },
 {
@@ -5743,6 +5805,13 @@
 "slug": "장례닷컴-seoul-gangseo",
 "by": [
 "Naver AI Tab"
+]
+},
+{
+"name": "홍익병원장례식장",
+"slug": "홍익병원장례식장-seoul-gangseo",
+"by": [
+"Google AI Overviews"
 ]
 },
 {
@@ -5760,7 +5829,7 @@
 "region": "seoul-gwangjin",
 "region_name": "광진구",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -5771,17 +5840,17 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 4,
-"price": 3,
-"hourly": 1,
+"phone": 3,
+"price": 4,
+"hourly": 0,
 "law24": 0,
 "cremation": 0,
-"certificate": 0
+"certificate": 2
 },
 "phones": [
+"0220307080",
 "0220307900",
-"0220307940",
-"15881533"
+"024441552"
 ],
 "named": [
 {
@@ -5801,7 +5870,33 @@
 "slug": "혜민병원장례식장-seoul-gwangjin",
 "by": [
 "Claude Haiku 5.5",
-"Google AI Overviews"
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab"
+]
+},
+{
+"name": "한양대학교병원 장례식장",
+"slug": "한양대학교병원-장례식장-seoul-gwangjin",
+"by": [
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews",
+"Naver AI Tab"
+]
+},
+{
+"name": "강동경희대병원 장례식장",
+"slug": "강동경희대병원-장례식장-seoul-gwangjin",
+"by": [
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "삼육서울병원장례식장",
+"slug": "삼육서울병원장례식장-seoul-gwangjin",
+"by": [
+"Claude Haiku 5.5"
 ]
 },
 {
@@ -5819,7 +5914,7 @@
 "region": "seoul-seodaemun",
 "region_name": "서대문구",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -5830,11 +5925,11 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 3,
-"price": 1,
+"phone": 4,
+"price": 2,
 "hourly": 0,
 "law24": 0,
-"cremation": 0,
+"cremation": 1,
 "certificate": 0
 },
 "phones": [
@@ -5844,8 +5939,8 @@
 ],
 "named": [
 {
-"name": "세브란스병원 신촌장례식장",
-"slug": "세브란스병원-신촌장례식장-seoul-seodaemun",
+"name": "신촌세브란스병원 장례식장",
+"slug": "신촌세브란스병원-장례식장-seoul-seodaemun",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
@@ -5856,18 +5951,32 @@
 ]
 },
 {
-"name": "서울적십자병원 장례식장",
-"slug": "서울적십자병원-장례식장-seoul-seodaemun",
-"by": [
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna"
-]
-},
-{
 "name": "동신병원 장례식장",
 "slug": "동신병원-장례식장-seoul-seodaemun",
 "by": [
-"GPT-6 Luna"
+"GPT-6 Luna",
+"Google AI Overviews"
+]
+},
+{
+"name": "서울대학교병원장례식장",
+"slug": "서울대학교병원장례식장-seoul-seodaemun",
+"by": [
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "서울은평성모장례식장",
+"slug": "서울은평성모장례식장-seoul-seodaemun",
+"by": [
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "서울적십자병원 장례식장",
+"slug": "서울적십자병원-장례식장-seoul-seodaemun",
+"by": [
+"Google AI Overviews"
 ]
 }
 ]
@@ -5878,7 +5987,7 @@
 "region": "seoul-yeongdeungpo",
 "region_name": "영등포구",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -5889,17 +5998,16 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 2,
-"price": 1,
+"phone": 1,
+"price": 2,
 "hourly": 0,
 "law24": 0,
 "cremation": 0,
 "certificate": 0
 },
 "phones": [
-"0226331444",
+"0226334455",
 "0226764444",
-"0226791122",
 "0226794444"
 ],
 "named": [
@@ -5932,6 +6040,7 @@
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
 "Google AI Overviews",
 "Naver AI Tab"
 ]
@@ -5941,6 +6050,7 @@
 "slug": "복지장례문화원-seoul-yeongdeungpo",
 "by": [
 "Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
 "Naver AI Tab",
 "Naver AI Briefing"
 ]
@@ -5950,24 +6060,31 @@
 "slug": "신화요양병원-장례식장-seoul-yeongdeungpo",
 "by": [
 "Claude Haiku 5.5",
-"GPT-6 Luna",
-"Naver AI Tab"
+"Gemini 3.5 Flash-Lite",
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
 "name": "여의도성모장례식장",
 "slug": "여의도성모장례식장-seoul-yeongdeungpo",
 "by": [
-"Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"Naver AI Tab"
+"Google AI Overviews"
 ]
 },
 {
-"name": "한림대학교 강남성심병원 장례식장",
-"slug": "한림대학교-강남성심병원-장례식장-seoul-yeongdeungpo",
+"name": "이대목동병원 장례식장",
+"slug": "이대목동병원-장례식장-seoul-yeongdeungpo",
 "by": [
 "Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite"
+]
+},
+{
+"name": "고대구로병원장례식장",
+"slug": "고대구로병원장례식장-seoul-yeongdeungpo",
+"by": [
 "Gemini 3.5 Flash-Lite"
 ]
 },
@@ -5975,7 +6092,7 @@
 "name": "성애병원장례식장",
 "slug": "성애병원장례식장-seoul-yeongdeungpo",
 "by": [
-"Gemini 3.5 Flash-Lite"
+"Naver AI Tab"
 ]
 },
 {
@@ -5986,17 +6103,17 @@
 ]
 },
 {
-"name": "이대목동병원 장례식장",
-"slug": "이대목동병원-장례식장-seoul-yeongdeungpo",
+"name": "이대서울병원장례식장",
+"slug": "이대서울병원장례식장-seoul-yeongdeungpo",
 "by": [
 "Claude Haiku 5.5"
 ]
 },
 {
-"name": "이대서울병원장례식장",
-"slug": "이대서울병원장례식장-seoul-yeongdeungpo",
+"name": "한림대학교 강남성심병원 장례식장",
+"slug": "한림대학교-강남성심병원-장례식장-seoul-yeongdeungpo",
 "by": [
-"Claude Haiku 5.5"
+"Gemini 3.5 Flash-Lite"
 ]
 }
 ]
@@ -6007,7 +6124,7 @@
 "region": "suncheon",
 "region_name": "순천시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -6019,32 +6136,20 @@
 "answers": 6,
 "facts": {
 "phone": 2,
-"price": 1,
+"price": 2,
 "hourly": 0,
 "law24": 0,
-"cremation": 1,
+"cremation": 0,
 "certificate": 0
 },
 "phones": [
+"0617202000",
 "0617234444",
 "0617534444",
 "0617544444",
-"0617599090",
-"0619004444"
+"0617599090"
 ],
 "named": [
-{
-"name": "성가롤로병원 장례식장",
-"slug": "성가롤로병원-장례식장-suncheon",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
 {
 "name": "순천의료원장례식장",
 "slug": "순천의료원장례식장-suncheon",
@@ -6058,22 +6163,34 @@
 ]
 },
 {
-"name": "순천한국병원장례식장",
-"slug": "순천한국병원장례식장-suncheon",
+"name": "정원장례식장",
+"slug": "정원장례식장-suncheon",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
 "Google AI Overviews",
 "Naver AI Tab",
 "Naver AI Briefing"
 ]
 },
 {
-"name": "정원장례식장",
-"slug": "정원장례식장-suncheon",
+"name": "성가롤로병원 장례식장",
+"slug": "성가롤로병원-장례식장-suncheon",
 "by": [
 "Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab"
+]
+},
+{
+"name": "순천한국병원장례식장",
+"slug": "순천한국병원장례식장-suncheon",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
 "Google AI Overviews",
 "Naver AI Tab",
 "Naver AI Briefing"
@@ -6094,15 +6211,15 @@
 "slug": "메디팜병원장례식장-suncheon",
 "by": [
 "Claude Haiku 5.5",
-"Google AI Overviews",
-"Naver AI Briefing"
+"Gemini 3.5 Flash-Lite"
 ]
 },
 {
-"name": "근로복지공단 순천병원 장례식장",
-"slug": "근로복지공단-순천병원-장례식장-suncheon",
+"name": "순천시립추모공원",
+"slug": "순천시립추모공원-suncheon",
 "by": [
-"Google AI Overviews"
+"Google AI Overviews",
+"Naver AI Briefing"
 ]
 },
 {
@@ -6127,7 +6244,7 @@
 "region": "wonju",
 "region_name": "원주시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -6138,7 +6255,7 @@
 ],
 "answers": 6,
 "facts": {
-"phone": 2,
+"phone": 3,
 "price": 2,
 "hourly": 1,
 "law24": 0,
@@ -6182,18 +6299,6 @@
 ]
 },
 {
-"name": "효담삼산병원장례식장",
-"slug": "효담삼산병원장례식장-wonju",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
 "name": "원주 바른장례식장",
 "slug": "원주-바른장례식장-wonju",
 "by": [
@@ -6208,7 +6313,18 @@
 "slug": "하늘원장례식장-wonju",
 "by": [
 "Claude Haiku 5.5",
+"GPT-6 Luna",
+"Naver AI Tab",
+"Naver AI Briefing"
+]
+},
+{
+"name": "효담삼산병원장례식장",
+"slug": "효담삼산병원장례식장-wonju",
+"by": [
+"Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
 "Naver AI Tab"
 ]
 },
@@ -6221,16 +6337,38 @@
 ]
 },
 {
+"name": "원주민중요양병원장례식장",
+"slug": "원주민중요양병원장례식장-wonju",
+"by": [
+"Claude Haiku 5.5",
+"Naver AI Tab"
+]
+},
+{
+"name": "원주추모공원",
+"slug": "원주추모공원-wonju",
+"by": [
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews"
+]
+},
+{
+"name": "원주 세인트병원 장례식장",
+"slug": "원주-세인트병원-장례식장-wonju",
+"by": [
+"Claude Haiku 5.5"
+]
+},
+{
 "name": "원주추모공원 화장장",
 "slug": "원주추모공원-화장장-wonju",
 "by": [
-"Google AI Overviews",
 "Naver AI Briefing"
 ]
 },
 {
-"name": "원주민중요양병원장례식장",
-"slug": "원주민중요양병원장례식장-wonju",
+"name": "하늘원 추모공원",
+"slug": "하늘원-추모공원-wonju",
 "by": [
 "Claude Haiku 5.5"
 ]
@@ -6243,7 +6381,7 @@
 "region": "yangsan",
 "region_name": "양산시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -6255,7 +6393,7 @@
 "answers": 6,
 "facts": {
 "phone": 3,
-"price": 1,
+"price": 2,
 "hourly": 0,
 "law24": 0,
 "cremation": 0,
@@ -6264,8 +6402,8 @@
 "phones": [
 "0553664440",
 "0553724447",
-"0553814444",
-"0559129444"
+"0553814144",
+"0553814444"
 ],
 "named": [
 {
@@ -6276,7 +6414,8 @@
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
 "Google AI Overviews",
-"Naver AI Tab"
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
@@ -6287,7 +6426,8 @@
 "Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
 "Google AI Overviews",
-"Naver AI Tab"
+"Naver AI Tab",
+"Naver AI Briefing"
 ]
 },
 {
@@ -6295,16 +6435,24 @@
 "slug": "쉴낙원-양산시민장례식장-yangsan",
 "by": [
 "Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
 "GPT-6 Luna",
-"Google AI Overviews",
 "Naver AI Tab"
+]
+},
+{
+"name": "웅상중앙병원장례식장",
+"slug": "웅상중앙병원장례식장-yangsan",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"Google AI Overviews"
 ]
 },
 {
 "name": "새웅상요양병원 장례식장",
 "slug": "새웅상요양병원-장례식장-yangsan",
 "by": [
-"Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
 "Naver AI Tab"
 ]
@@ -6318,53 +6466,30 @@
 ]
 },
 {
-"name": "양산성모병원 장례식장",
-"slug": "양산성모병원-장례식장-yangsan",
-"by": [
-"GPT-6 Luna",
-"Naver AI Tab"
-]
-},
-{
-"name": "웅상중앙병원장례식장",
-"slug": "웅상중앙병원장례식장-yangsan",
+"name": "양산서울요양병원 장례식장",
+"slug": "양산서울요양병원-장례식장-yangsan",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite"
-]
-},
-{
-"name": "혜인요양병원장례식장",
-"slug": "혜인요양병원장례식장-yangsan",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite"
-]
-},
-{
-"name": "네이버 예약",
-"slug": "네이버-예약-yangsan",
-"by": [
-"Naver AI Tab"
-]
-},
-{
-"name": "양산 혜인병원 장례식장",
-"slug": "양산-혜인병원-장례식장-yangsan",
-"by": [
 "Google AI Overviews"
 ]
 },
 {
-"name": "양산서울요양병원 장례식장",
-"slug": "양산서울요양병원-장례식장-yangsan",
+"name": "양산성모병원 장례식장",
+"slug": "양산성모병원-장례식장-yangsan",
 "by": [
-"Claude Haiku 5.5"
+"Naver AI Tab"
 ]
 },
 {
 "name": "양산장례센터",
 "slug": "양산장례센터-yangsan",
+"by": [
+"Naver AI Tab"
+]
+},
+{
+"name": "여정장례서비스",
+"slug": "여정장례서비스-yangsan",
 "by": [
 "Naver AI Tab"
 ]
@@ -6377,7 +6502,7 @@
 "region": "yeosu",
 "region_name": "여수시",
 "level": "sigungu",
-"week": "2026-12-20",
+"week": "2026-12-27",
 "surfaces": [
 "Claude Haiku 5.5",
 "GPT-6 Luna",
@@ -6399,22 +6524,42 @@
 "0616410404",
 "0616424444",
 "0616508444",
-"0616538884",
+"0616811486",
 "0616814444",
 "0616844444",
 "0616854444",
 "0616884444",
-"0616924440",
-"0616924444"
+"0616924440"
 ],
 "named": [
+{
+"name": "여수보람장례식장",
+"slug": "여수보람장례식장-yeosu",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Tab"
+]
+},
+{
+"name": "여수전남병원 장례식장",
+"slug": "여수전남병원-장례식장-yeosu",
+"by": [
+"Claude Haiku 5.5",
+"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
+"Google AI Overviews",
+"Naver AI Briefing"
+]
+},
 {
 "name": "여수제일병원장례식장",
 "slug": "여수제일병원장례식장-yeosu",
 "by": [
 "Claude Haiku 5.5",
 "Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
 "Google AI Overviews",
 "Naver AI Tab",
 "Naver AI Briefing"
@@ -6425,20 +6570,9 @@
 "slug": "여수장례식장-yeosu",
 "by": [
 "Claude Haiku 5.5",
-"GPT-6 Luna",
 "Google AI Overviews",
 "Naver AI Tab",
 "Naver AI Briefing"
-]
-},
-{
-"name": "경산장례식장",
-"slug": "경산장례식장-yeosu",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
-"GPT-6 Luna",
-"Naver AI Tab"
 ]
 },
 {
@@ -6452,30 +6586,27 @@
 ]
 },
 {
-"name": "호남장례식장",
-"slug": "호남장례식장-yeosu",
+"name": "경산장례식장",
+"slug": "경산장례식장-yeosu",
 "by": [
 "Claude Haiku 5.5",
-"Google AI Overviews",
-"Naver AI Tab",
-"Naver AI Briefing"
-]
-},
-{
-"name": "여수보람장례식장",
-"slug": "여수보람장례식장-yeosu",
-"by": [
-"Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
+"GPT-6 Luna",
 "Naver AI Tab"
 ]
 },
 {
-"name": "여수전남병원 장례식장",
-"slug": "여수전남병원-장례식장-yeosu",
+"name": "여천전남병원장례식장",
+"slug": "여천전남병원장례식장-yeosu",
 "by": [
 "Claude Haiku 5.5",
-"Gemini 3.5 Flash-Lite",
+"Gemini 3.5 Flash-Lite"
+]
+},
+{
+"name": "호남장례식장",
+"slug": "호남장례식장-yeosu",
+"by": [
+"Claude Haiku 5.5",
 "Google AI Overviews"
 ]
 },
@@ -6483,7 +6614,13 @@
 "name": "여수강남요양병원 장례식장",
 "slug": "여수강남요양병원-장례식장-yeosu",
 "by": [
-"Claude Haiku 5.5",
+"Claude Haiku 5.5"
+]
+},
+{
+"name": "여수경산장례식장",
+"slug": "여수경산장례식장-yeosu",
+"by": [
 "Gemini 3.5 Flash-Lite"
 ]
 },
@@ -6491,15 +6628,7 @@
 "name": "여수성심병원장례식장",
 "slug": "여수성심병원장례식장-yeosu",
 "by": [
-"Claude Haiku 5.5",
-"Google AI Overviews"
-]
-},
-{
-"name": "여천전남병원장례식장",
-"slug": "여천전남병원장례식장-yeosu",
-"by": [
-"Gemini 3.5 Flash-Lite"
+"Claude Haiku 5.5"
 ]
 }
 ]
